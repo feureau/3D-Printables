@@ -1,0 +1,57 @@
+{
+  "packages": {
+    "objects": 4,
+    "plate_gaps_mm": [
+      6.0,
+      6.0,
+      6.0
+    ]
+  },
+  "cutters": {
+    "main": {
+      "height_mm": 15.0,
+      "opening_error_mm": 1.0452837172785445e-07,
+      "edge_mm": 0.6000307057848923
+    },
+    "star": {
+      "height_mm": 10.0,
+      "opening_error_mm": 1.123735713721714e-07,
+      "edge_mm": 0.6002882615100763
+    },
+    "pot": {
+      "height_mm": 10.0,
+      "opening_error_mm": 1.0976069703566148e-07,
+      "edge_mm": 0.6002116688371509
+    }
+  },
+  "slices": {
+    "embosser": {
+      "layers": 99,
+      "last_printed_z_mm": 14.85,
+      "model_height_mm": 14.8810396194458
+    },
+    "main": {
+      "layers": 100,
+      "last_printed_z_mm": 15.0,
+      "model_height_mm": 15.0
+    },
+    "pot": {
+      "layers": 67,
+      "last_printed_z_mm": 10.05,
+      "model_height_mm": 10.0
+    },
+    "star": {
+      "layers": 67,
+      "last_printed_z_mm": 10.05,
+      "model_height_mm": 10.0
+    }
+  },
+  "minimum_clearance_mm": 0.4489510547350027,
+  "stop_contact_mm2": 426.1006799339492,
+  "intersecting_nonadjacent_triangles": {
+    "embosser": 0,
+    "main": 0,
+    "pot": 0,
+    "star": 0
+  }
+}

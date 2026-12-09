@@ -1,0 +1,83 @@
+{
+  "packages": {
+    "objects": 7,
+    "plate_gaps_mm": [
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0
+    ]
+  },
+  "slicer": {
+    "01_main_cutter": {
+      "layers": 100,
+      "last_z_mm": 15.0,
+      "top_path_mm": 272.24860611999145,
+      "top_footprint_coverage_by_island": [
+        1.0000000000000095
+      ]
+    },
+    "02_embosser": {
+      "layers": 40,
+      "last_z_mm": 6.0,
+      "top_path_mm": 3.9223885685786763,
+      "top_footprint_coverage_by_island": [
+        0.998138271091359,
+        0.9999999999999996,
+        0.9987826428615475
+      ]
+    },
+    "03_star_cutter": {
+      "layers": 67,
+      "last_z_mm": 10.05,
+      "top_path_mm": 60.20937563470933,
+      "top_footprint_coverage_by_island": [
+        0.7683110713498067
+      ]
+    },
+    "04_pot_cutter": {
+      "layers": 67,
+      "last_z_mm": 10.05,
+      "top_path_mm": 105.32498689360155,
+      "top_footprint_coverage_by_island": [
+        0.9979346284154232
+      ]
+    },
+    "05_embosser_handle": {
+      "layers": 300,
+      "last_z_mm": 45.0,
+      "top_path_mm": 197.10321307755427,
+      "top_footprint_coverage_by_island": [
+        0.9993920855567913
+      ]
+    },
+    "06_star_pusher": {
+      "layers": 267,
+      "last_z_mm": 40.05,
+      "top_path_mm": 96.20237932021297,
+      "top_footprint_coverage_by_island": [
+        0.9985328238532819
+      ]
+    },
+    "07_pot_pusher": {
+      "layers": 267,
+      "last_z_mm": 40.05,
+      "top_path_mm": 70.56011031720601,
+      "top_footprint_coverage_by_island": [
+        0.9973252999489666
+      ]
+    }
+  },
+  "nonadjacent_intersecting_triangle_pairs": {
+    "01_main_cutter": 0,
+    "02_embosser": 0,
+    "03_star_cutter": 0,
+    "04_pot_cutter": 0,
+    "05_embosser_handle": 0,
+    "06_star_pusher": 0,
+    "07_pot_pusher": 0
+  },
+  "profile": "Generic CuraEngine planar slicing, 0.4 mm nozzle, 0.15 mm layers, 3 requested walls, supports off. Coverage estimates use a 0.44 mm swept width."
+}

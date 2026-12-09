@@ -1,0 +1,157 @@
+{
+  "plate_dimensions_mm": [
+    205.6821239138002,
+    50.99936473709138
+  ],
+  "embosser_design": {
+    "lipless": true,
+    "flat_back": true,
+    "clearance_per_side_mm": 0.698368368141998,
+    "backing_thickness_mm": 3.0,
+    "max_relief_height_mm": 3.0,
+    "total_height_mm": 5.978321552276611,
+    "handle_glue_center_cad_mm": [
+      26.090651161657593,
+      32.43709435325439
+    ],
+    "handle_min_wall_margin_mm": 4.779443453427752
+  },
+  "star_pusher_design": {
+    "flat_face": true,
+    "clearance_per_side_mm": 0.5490207773949818,
+    "shaft_dimensions_mm": [
+      14.8678918558772,
+      11.672494299811639
+    ],
+    "grip_diameter_mm": 7.0,
+    "total_height_mm": 40.0
+  },
+  "pot_pusher_design": {
+    "flat_face": true,
+    "clearance_per_side_mm": 0.5490191164312705,
+    "shaft_dimensions_mm": [
+      18.901761949698052,
+      7.800482737921158
+    ],
+    "grip_diameter_mm": 6.0,
+    "total_height_mm": 40.0
+  },
+  "pass_through_travel": [
+    {
+      "embosser_back_z_mm": 6.0,
+      "max_section_overlap_mm2": 0.0
+    },
+    {
+      "embosser_back_z_mm": 10.0,
+      "max_section_overlap_mm2": 0.0
+    },
+    {
+      "embosser_back_z_mm": 15.0,
+      "max_section_overlap_mm2": 0.0
+    },
+    {
+      "embosser_back_z_mm": 19.0,
+      "max_section_overlap_mm2": 0.0
+    }
+  ],
+  "parts": {
+    "01_main_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 4492,
+      "cad_volume_mm3": 3136.00770092362,
+      "mesh_volume_mm3": 3136.0077216262057,
+      "dimensions_mm": [
+        40.64206552505493,
+        50.999364733695984,
+        15.0
+      ]
+    },
+    "02_embosser": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 4120,
+      "cad_volume_mm3": 2851.882681879374,
+      "mesh_volume_mm3": 2851.88268224443,
+      "dimensions_mm": [
+        33.227959632873535,
+        43.57665729522705,
+        5.978321552276611
+      ]
+    },
+    "03_star_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 6848,
+      "cad_volume_mm3": 830.6564134561639,
+      "mesh_volume_mm3": 830.6563816739732,
+      "dimensions_mm": [
+        20.967952728271484,
+        17.78149664402008,
+        10.0
+      ]
+    },
+    "04_pot_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 4990,
+      "cad_volume_mm3": 863.645308972856,
+      "mesh_volume_mm3": 863.6453372836708,
+      "dimensions_mm": [
+        25.074490547180176,
+        13.904293060302734,
+        10.0
+      ]
+    },
+    "05_embosser_handle": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 764,
+      "cad_volume_mm3": 3946.1632052299105,
+      "mesh_volume_mm3": 3946.1631698791402,
+      "dimensions_mm": [
+        16.0,
+        16.0,
+        45.0
+      ]
+    },
+    "06_star_pusher": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 1088,
+      "cad_volume_mm3": 2505.973561832794,
+      "mesh_volume_mm3": 2505.973566108915,
+      "dimensions_mm": [
+        14.867891788482666,
+        11.672493934631348,
+        40.0
+      ]
+    },
+    "07_pot_pusher": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 792,
+      "cad_volume_mm3": 2410.8281000894744,
+      "mesh_volume_mm3": 2410.828118870518,
+      "dimensions_mm": [
+        18.901762008666992,
+        7.800482749938965,
+        40.0
+      ]
+    }
+  }
+}

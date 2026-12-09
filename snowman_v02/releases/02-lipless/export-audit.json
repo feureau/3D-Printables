@@ -1,0 +1,120 @@
+{
+  "packages": {
+    "objects": 9,
+    "plate_gaps_mm": [
+      5.0,
+      5.000004000000004,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ]
+  },
+  "slicer": {
+    "01_vanilla_cutter": {
+      "layers": 100,
+      "last_z_mm": 15.0,
+      "top_path_mm": 254.66602717332935,
+      "top_footprint_coverage_by_island": [
+        0.999194509331741
+      ]
+    },
+    "02_vanilla_embosser": {
+      "layers": 40,
+      "last_z_mm": 6.0,
+      "top_path_mm": 61.6744993236257,
+      "top_footprint_coverage_by_island": [
+        0.9970789562934249,
+        0.9726322419338529,
+        0.9997681188094413,
+        0.9933040145758972,
+        0.9973990103980555,
+        0.995210149522517
+      ]
+    },
+    "03_vanilla_handle": {
+      "layers": 300,
+      "last_z_mm": 45.0,
+      "top_path_mm": 197.10321307755427,
+      "top_footprint_coverage_by_island": [
+        0.9993920855567913
+      ]
+    },
+    "04_cocoa_cutter": {
+      "layers": 67,
+      "last_z_mm": 10.05,
+      "top_path_mm": 125.87378394377288,
+      "top_footprint_coverage_by_island": [
+        0.9996864698874194
+      ]
+    },
+    "05_cocoa_embosser": {
+      "layers": 40,
+      "last_z_mm": 6.0,
+      "top_path_mm": 45.226980009396215,
+      "top_footprint_coverage_by_island": [
+        0.9996605560876636,
+        0.9997216025804386
+      ]
+    },
+    "06_cocoa_handle": {
+      "layers": 223,
+      "last_z_mm": 33.45,
+      "top_path_mm": 70.62301484431372,
+      "top_footprint_coverage_by_island": [
+        0.9985198897956243
+      ]
+    },
+    "07_red_cutter": {
+      "layers": 67,
+      "last_z_mm": 10.05,
+      "top_path_mm": 145.69529564817088,
+      "top_footprint_coverage_by_island": [
+        0.9841252069156993
+      ]
+    },
+    "08_red_embosser": {
+      "layers": 40,
+      "last_z_mm": 6.0,
+      "top_path_mm": 97.16204575219999,
+      "top_footprint_coverage_by_island": [
+        0.9998187970162914,
+        0.9986630871228516,
+        0.9990198311741666,
+        0.9999117279298638,
+        0.9997487262021614,
+        0.9998504087229017,
+        0.9991004476613281,
+        0.9997026104923343,
+        0.9999622160440558,
+        0.9998062930281659,
+        0.9998554146045447,
+        0.9991352899043209,
+        0.9987430712584859,
+        0.999814835605727
+      ]
+    },
+    "09_red_handle": {
+      "layers": 220,
+      "last_z_mm": 33.0,
+      "top_path_mm": 58.62769767334521,
+      "top_footprint_coverage_by_island": [
+        0.9938180394266892
+      ]
+    }
+  },
+  "nonadjacent_intersecting_triangle_pairs": {
+    "01_vanilla_cutter": 0,
+    "02_vanilla_embosser": 0,
+    "03_vanilla_handle": 0,
+    "04_cocoa_cutter": 0,
+    "05_cocoa_embosser": 0,
+    "06_cocoa_handle": 0,
+    "07_red_cutter": 0,
+    "08_red_embosser": 0,
+    "09_red_handle": 0
+  },
+  "profile": "Generic CuraEngine planar slicing, 0.4 mm nozzle, 0.15 mm layers, 3 requested walls, supports off. Coverage estimates use a 0.44 mm swept width."
+}

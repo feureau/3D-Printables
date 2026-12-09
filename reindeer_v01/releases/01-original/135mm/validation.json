@@ -1,0 +1,199 @@
+{
+  "source_sha256": "efad37a1b1c008491100cc3be7f2ed0394e4a572eabf080b95d3901300d3a0cb",
+  "scale_xy": 3.0,
+  "plate_dimensions_mm": [
+    212.7045141213515,
+    176.99995354778383
+  ],
+  "cookie_dimensions_mm": [
+    100.1522664,
+    135.0
+  ],
+  "nose_dimensions_mm": [
+    21.902141399999998,
+    14.701437299999995
+  ],
+  "embosser_design": {
+    "original_detailed_artwork": true,
+    "detail_islands": 11,
+    "lipless": true,
+    "flat_back": true,
+    "target_clearance_per_side_mm": 0.8,
+    "measured_clearance_per_side_mm": 0.7989970631071373,
+    "detail_to_backing_edge_mm": 2.759842319920475,
+    "backing_dimensions_mm": [
+      98.55225326693375,
+      133.39998140835658
+    ],
+    "backing_thickness_mm": 3.5,
+    "relief_height_mm": 3.0,
+    "total_height_mm": 6.5,
+    "handle_glue_center_cad_mm": [
+      0.0,
+      -60.0
+    ],
+    "handle_min_wall_margin_mm": 20.436903875621695
+  },
+  "handle_design": {
+    "base_diameter_mm": 28.0,
+    "base_height_mm": 3.0,
+    "flare_height_mm": 5.0,
+    "flare_angle_deg": 45.0,
+    "grip_diameter_mm": 18.0,
+    "grip_height_mm": 40.0,
+    "total_height_mm": 48.0
+  },
+  "nose_pusher_design": {
+    "flat_face": true,
+    "printed_oval_down": true,
+    "target_clearance_per_side_mm": 0.7,
+    "measured_clearance_per_side_mm": 0.6999996077835408,
+    "oval_dimensions_mm": [
+      20.50154239238118,
+      13.301315681637583
+    ],
+    "shaft_height_mm": 15.0,
+    "taper_height_mm": 4.0,
+    "grip_diameter_mm": 10.0,
+    "grip_height_mm": 21.0,
+    "total_height_mm": 40.0
+  },
+  "pass_through_travel": [
+    {
+      "embosser_back_z_mm": 6.5,
+      "max_section_overlap_mm2": 0.0
+    },
+    {
+      "embosser_back_z_mm": 10.0,
+      "max_section_overlap_mm2": 0.0
+    },
+    {
+      "embosser_back_z_mm": 14.0,
+      "max_section_overlap_mm2": 0.0
+    },
+    {
+      "embosser_back_z_mm": 18.0,
+      "max_section_overlap_mm2": 0.0
+    },
+    {
+      "embosser_back_z_mm": 22.0,
+      "max_section_overlap_mm2": 0.0
+    }
+  ],
+  "parts": {
+    "01_caramel_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 27662,
+      "cad_volume_mm3": 16953.680977283202,
+      "mesh_volume_mm3": 16953.679800907685,
+      "dimensions_mm": [
+        108.15225982666016,
+        142.99995350837708,
+        18.0
+      ],
+      "sections": [
+        {
+          "z_mm": 2.0,
+          "opening_max_error_mm": 7.623608818521638e-06,
+          "min_wall_mm": 3.999114611938657
+        },
+        {
+          "z_mm": 14.49,
+          "opening_max_error_mm": 7.623608818521638e-06,
+          "min_wall_mm": 1.5991418040634164
+        },
+        {
+          "z_mm": 16.25,
+          "opening_max_error_mm": 7.623608818521638e-06,
+          "min_wall_mm": 1.0995698619383905
+        },
+        {
+          "z_mm": 17.9999,
+          "opening_max_error_mm": 7.629634236617961e-06,
+          "min_wall_mm": 0.5998937268080412
+        }
+      ]
+    },
+    "02_caramel_embosser": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 31736,
+      "cad_volume_mm3": 41430.171997373065,
+      "mesh_volume_mm3": 41430.171978426784,
+      "dimensions_mm": [
+        98.55225372314453,
+        133.39997839927673,
+        6.5
+      ]
+    },
+    "03_red_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 3480,
+      "cad_volume_mm3": 1328.8292948207575,
+      "mesh_volume_mm3": 1328.8292293549785,
+      "dimensions_mm": [
+        27.89957618713379,
+        20.70092010498047,
+        12.0
+      ],
+      "sections": [
+        {
+          "z_mm": 1.5,
+          "opening_max_error_mm": 3.5921586823224383e-06,
+          "min_wall_mm": 2.998717299999999
+        },
+        {
+          "z_mm": 9.49,
+          "opening_max_error_mm": 3.5921586823224383e-06,
+          "min_wall_mm": 1.399033168416104
+        },
+        {
+          "z_mm": 10.75,
+          "opening_max_error_mm": 3.5921586823224383e-06,
+          "min_wall_mm": 0.9995156543387265
+        },
+        {
+          "z_mm": 11.9999,
+          "opening_max_error_mm": 3.6094273371456847e-06,
+          "min_wall_mm": 0.5997748999999999
+        }
+      ]
+    },
+    "04_embosser_handle": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 764,
+      "cad_volume_mm3": 14126.029463643237,
+      "mesh_volume_mm3": 14126.029518895613,
+      "dimensions_mm": [
+        28.0,
+        28.0,
+        48.0
+      ]
+    },
+    "05_red_pusher": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 892,
+      "cad_volume_mm3": 5408.460656742451,
+      "mesh_volume_mm3": 5408.460646819323,
+      "dimensions_mm": [
+        20.501543045043945,
+        13.301315784454346,
+        40.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+Yes. I recommend creating a dedicated subproject called `cookie-tooling` under Scratch, with Codex responsible for the CAD engineering and automated generation of printable 3D models.
+
+Rather than asking Codex to model each cookie manually, we should build a reusable **SVG-to-3D cookie tooling generator**.
+
+I've prepared the project handoff package, including our actual Gingerbread Man V05 SVG and the engineering specifications.
+
+**Cookie Tooling — Codex Handoff**
+
+ZIP · 169 KB · Original SVG, specifications, configuration and geometry validation
+
+Download project package
+
+## **1. Project structure**
+
+Extract the package into your existing Scratch directory.
+
+&#x20;**Scratch**
+
+&#x20;**cookie-tooling**
+
+&#x20;README.md
+
+&#x20;AGENTS.md
+
+&#x20;config
+
+gingerbread-v05.json
+
+&#x20;docs
+
+engineering-spec.mdsource-validation.json
+
+&#x20;inputs
+
+&#x20;gingerbread-v05
+
+gingerbread_combined_grayscale.svgembosser_heightmap_16bit.pngpreview\.png
+
+The `AGENTS.md` file contains the implementation instructions for Codex, including our established design rules, engineering requirements and acceptance criteria.
+
+## **2. Division of responsibilities**
+
+| Task                           | ChatGPT | Codex |
+| ------------------------------ | ------- | ----- |
+| Creative direction             | ✓       |       |
+| Cookie concept images          | ✓       |       |
+| Cookie artwork                 | ✓       |       |
+| Colour region selection        | ✓       |       |
+| Master SVG development         | ✓       |       |
+| SVG geometry validation        | ✓       | ✓     |
+| CAD automation                 |         | ✓     |
+| 3D solid modelling             |         | ✓     |
+| Cutting-edge geometry          |         | ✓     |
+| Handles and depth stops        |         | ✓     |
+| Mechanical interference checks |         | ✓     |
+| STL and STEP generation        |         | ✓     |
+| 3D printing preparation        |         | ✓     |
+| Physical prototype testing     | You     | You   |
+
+This allows us to continue developing the artistic designs here while Codex handles the technical implementation.
+
+## **3. Intended automated workflow**
+
+Eventually, we should be able to give Codex a new SVG and generate the entire printable toolset using a single command.
+
+## **4. Expected output from Codex**
+
+For the Gingerbread Man, Codex should produce:
+
+| Output                       | Purpose                                       |
+| ---------------------------- | --------------------------------------------- |
+| `01_main_cutter.stl`         | Printable main cutter                         |
+| `02_integrated_embosser.stl` | Printable embosser with integrated depth stop |
+| `03_bow_cutter.stl`          | Printable contrasting dough cutter            |
+| `complete_toolset.step`      | CAD solid geometry                            |
+| `complete_toolset.3mf`       | Combined printing arrangement, if supported   |
+| `preview.png`                | 3D visualisation                              |
+| `validation.json`            | Engineering validation results                |
+
+All dimensional parameters should remain configurable, so we can adjust wall thickness, clearance, dough thickness and relief depths without redesigning the original artwork.
+
+## **5. Geometry already verified**
+
+I reopened our actual V05 SVG and independently checked its vector geometry before including it in the package.
+
+| Measurement                      | Verified value     |
+| -------------------------------- | ------------------ |
+| Main cutter opening              | 38.9406 × 45 mm    |
+| Embosser backing                 | 38.04 × 44.0996 mm |
+| Minimum embosser clearance       | 0.4488 mm          |
+| Bow cutter opening               | 13.8 × 6.9217 mm   |
+| Bow recess                       | 14.1 × 7.2215 mm   |
+| Minimum inlay clearance          | 0.1497 mm          |
+| Body relief and bow boss overlap | 0 mm²              |
+
+These measurements are included as regression targets for Codex to verify independently.
+
+## **6. What to tell Codex**
+
+After extracting the project into Scratch and opening the new folder in Codex, give it this instruction:
+
+Read AGENTS.md, README.md, the engineering specification and the supplied Gingerbread Man V05 SVG.
+
+Implement a reusable, parametric SVG-to-3D cookie tooling generator using vector-based solid CAD modelling.
+
+Use Gingerbread Man V05 as the first implementation and regression test.
+
+Generate the three complete physical tools: the main cookie cutter, the integrated multi-level embosser with mechanical depth control, and the contrasting bow dough cutter.
+
+Preserve all original SVG geometry, physical dimensions, relief heights and fitting clearances. Keep manufacturing parameters configurable.
+
+Validate the CAD solids, watertight meshes, mechanical fit, cutting-edge geometry and printing orientation before exporting STL and STEP files. Export a combined 3MF if supported.
+
+Provide rendered 3D previews, assembly cross-sections, automated tests and a validation report.
+
+The long-term objective is to generate printable tooling automatically from any future cookie SVG that follows our master specification.
+
+Work within this subproject and document all implementation decisions, limitations and unresolved engineering issues.
+
+## **7. Long-term objective**
+
+I would treat this as a small software development project rather than a one-off CAD conversion.
+
+Once the generator works, we can use it for all six Christmas designs, the future 24-piece Advent collection and entirely different seasonal cookie collections.
+
+**The artistic geometry changes. The manufacturing engineering stays consistent.**
+
+I have prepared the portable project package, but have not directly created the folder on your local computer. Codex still needs to implement the CAD generator, and the actual printing, dough release, inlay construction and food-contact suitability remain untested. The package explicitly documents these limitations.
+
+Download Cookie Tooling project package⁠

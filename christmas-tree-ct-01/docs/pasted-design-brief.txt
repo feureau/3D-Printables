@@ -1,0 +1,169 @@
+# **Christmas Tree — Traditional Christmas**
+
+## **Cookie Cutter & Embosser Design Specification V01**
+
+I've prepared the design document using our approved potted Christmas tree and the manufacturing standards established through Gingerbread Man V05.
+
+Download complete design specification and reference image (.zip)⁠
+
+Download design document (.md)⁠
+
+The Markdown format is intentional so that the specification can be incorporated directly into our Scratch `cookie-tooling` project for Codex.
+
+## **1. Approved visual reference**
+
+Approved potted Christmas tree cookie
+
+**Matcha green**
+
+Main dough
+
+**Golden yellow**
+
+Star inlay
+
+**Terracotta**
+
+Pot inlay
+
+Three colours, two contrasting dough inserts, with all small decorative details created through mould impressions.
+
+## **2. Proposed cookie dimensions**
+
+Conceptual dimension allocation, not final manufacturing geometry.
+
+| Parameter                   | Proposed dimension       |
+| --------------------------- | ------------------------ |
+| Overall cookie height       | 45 mm                    |
+| Overall cookie width        | Approximately 35 mm      |
+| Star region                 | Approximately 14 × 12 mm |
+| Pot region                  | Approximately 18 × 8 mm  |
+| Base dough thickness        | 5 mm                     |
+| Contrasting dough thickness | 1.5 mm                   |
+
+The dimensions are estimated from the proportions of the approved image. We will calculate the exact dimensions when generating the vector artwork.
+
+## **3. Decorative artwork**
+
+| Feature                    | Construction method                 |
+| -------------------------- | ----------------------------------- |
+| Golden star                | Solid dough inlay                   |
+| Green foliage              | Main dough                          |
+| Three rounded branch tiers | Main silhouette and stamped details |
+| Three flowing garlands     | Stamped                             |
+| Three round baubles        | Stamped                             |
+| Two four-point sparkles    | Stamped                             |
+| Terracotta pot             | Solid dough inlay                   |
+| Pot rim                    | Stamped                             |
+| Pot decorative diamond     | Stamped                             |
+
+The star should remain plain. There is no need to introduce additional detail simply because the embosser supports it.
+
+## **4. Required physical tools**
+
+Following our established SVG standard, this three-colour cookie requires four physical tools.
+
+Intended combined SVG arrangement. Illustrative only; actual profiles will be generated mathematically.
+
+| Tool                     | Function                                              |
+| ------------------------ | ----------------------------------------------------- |
+| 01 — Main cutter         | Cuts the complete tree, star and pot silhouette       |
+| 02 — Integrated embosser | Stamps foliage details and creates both inlay pockets |
+| 03 — Star cutter         | Cuts golden-yellow dough                              |
+| 04 — Pot cutter          | Cuts terracotta dough                                 |
+
+All four profiles will be arranged side by side in **one combined SVG file**, at their original physical scale.
+
+## **5. Integrated embosser height map**
+
+We will retain exactly the same grayscale encoding as the Gingerbread Man.
+
+**Backing plate**
+
+\#9D9D9D
+
+**4.0 mm**
+
+**Foliage details, garlands, baubles and sparkles**
+
+\#C4C4C4
+
+**5.0 mm**
+
+**Solid star and pot pocket projections**
+
+\#E4E4E4
+
+**5.8 mm**
+
+**Pot rim and decorative diamond relief**
+
+\#FFFFFF
+
+**6.5 mm**
+
+The star has no internal decorative relief, so its entire projection remains at Z = 5.8 mm.
+
+The pot's stamped rim and diamond extend to Z = 6.5 mm.
+
+## **6. Important engineering difference from the Gingerbread Man**
+
+The Gingerbread Man's bow is located entirely inside the cookie silhouette. The Christmas tree's star and pot, however, sit at the outer perimeter.
+
+This introduces a new engineering constraint.
+
+**Original concept**
+
+Yellow dough reaches the outer edge.
+
+**Proposed inlay construction**
+
+Narrow green border around the contrasting dough.
+
+Our current embosser is inset by 0.45 mm from the main cutter opening. Consequently, a solid star projection extending all the way to the outer edge would not fit our existing tooling system.
+
+I propose retaining a narrow green border around the star and pot.
+
+| Parameter                             | Proposed value  |
+| ------------------------------------- | --------------- |
+| Embosser clearance                    | 0.45 mm         |
+| Pocket setback from outer cookie edge | 0.90 mm minimum |
+| Insert clearance inside pocket        | 0.15 mm         |
+| Nominal visible green perimeter       | 1.05 mm minimum |
+
+This is an intentional modification to the approved visual reference, not yet a final artistic decision. We should assess its appearance in the SVG preview.
+
+## **7. Manufacturing specifications**
+
+All other parameters remain consistent with the Gingerbread Man tooling system.
+
+| Parameter         | Main cutter | Embosser | Inlay cutters |
+| ----------------- | ----------- | -------- | ------------- |
+| Height            | 15 mm       | 15.2 mm  | 10 mm         |
+| Wall thickness    | 1.2 mm      | —        | 1.2 mm        |
+| Cutting edge      | 0.6 mm      | —        | 0.6 mm        |
+| Taper height      | 3 mm        | —        | 2 mm          |
+| Backing thickness | —           | 4 mm     | —             |
+| Grip thickness    | 3 mm        | 3 mm     | 3 mm          |
+
+Additional specifications include a 0.7 mm ordinary impression depth, 1.5 mm inlay pocket depth and the same integrated plunger-style depth stop.
+
+## **8. Final deliverables**
+
+| Deliverable                          | Status   |
+| ------------------------------------ | -------- |
+| Approved cookie reference image      | Complete |
+| Cookie tooling design document       | Complete |
+| Combined four-tool manufacturing SVG | Next     |
+| Grayscale height map                 | Pending  |
+| Mathematical geometry validation     | Pending  |
+| Finished-cookie vector preview       | Pending  |
+| Codex CAD configuration              | Pending  |
+| 3D-printable models                  | Pending  |
+| Physical testing                     | Deferred |
+
+The complete design document also contains the SVG group naming convention, exact Z-height metadata, mathematical offset rules, CAD specifications, manufacturing sequence and mandatory validation requirements.
+
+The Christmas tree will be particularly useful as our **second regression fixture for the Codex tooling generator**, because it introduces three dough colours, two independent inlay cutters, two pocket projections and asymmetric stamped artwork.
+
+The next step is generating `christmas_tree_potted_v01.svg` according to this specification.

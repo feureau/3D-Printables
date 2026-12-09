@@ -1,0 +1,44 @@
+{
+  "packages": {
+    "objects": 3,
+    "plate_gaps_mm": [
+      6.0,
+      6.0
+    ]
+  },
+  "slicer": {
+    "01_main_cutter": {
+      "layers": 100,
+      "last_z_mm": 15.0,
+      "top_path_mm": 329.2017181895336,
+      "top_footprint_coverage_by_island": [
+        0.9977275166639258
+      ]
+    },
+    "02_integrated_embosser": {
+      "layers": 101,
+      "last_z_mm": 15.15,
+      "top_path_mm": 24.46350263813669,
+      "top_footprint_coverage_by_island": [
+        0.9951242497225627,
+        0.9953643259621684,
+        0.9999747442231409,
+        0.9998475822154644
+      ]
+    },
+    "03_bow_cutter": {
+      "layers": 67,
+      "last_z_mm": 10.05,
+      "top_path_mm": 81.75425369267003,
+      "top_footprint_coverage_by_island": [
+        0.9999733905098052
+      ]
+    }
+  },
+  "nonadjacent_intersecting_triangle_pairs": {
+    "01_main_cutter": 0,
+    "02_integrated_embosser": 0,
+    "03_bow_cutter": 0
+  },
+  "profile": "Generic CuraEngine planar slicing, 0.4 mm nozzle, 0.15 mm layers, 3 requested walls, supports off. Coverage estimates use a 0.44 mm swept width."
+}

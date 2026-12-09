@@ -1,0 +1,32 @@
+{
+  "packages": {
+    "objects": 2,
+    "plate_gaps_mm": [
+      6.0
+    ]
+  },
+  "slicer": {
+    "01_cocoa_cutter": {
+      "layers": 67,
+      "last_z_mm": 10.05,
+      "top_path_mm": 125.81910110877034,
+      "top_footprint_coverage_by_island": [
+        0.999390193713887
+      ]
+    },
+    "02_cocoa_embosser": {
+      "layers": 79,
+      "last_z_mm": 11.85,
+      "top_path_mm": 45.241092092225614,
+      "top_footprint_coverage_by_island": [
+        0.9999274993267534,
+        0.9999054190315788
+      ]
+    }
+  },
+  "nonadjacent_intersecting_triangle_pairs": {
+    "01_cocoa_cutter": 0,
+    "02_cocoa_embosser": 0
+  },
+  "profile": "Generic CuraEngine planar slicing, 0.4 mm nozzle, 0.15 mm layers, 3 requested walls, supports off. Coverage estimates use a 0.44 mm swept width."
+}

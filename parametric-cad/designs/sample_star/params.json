@@ -1,0 +1,17 @@
+{
+  "target_size_mm": 80.0,
+  "cutter_height_mm": 15.0,
+  "wall_thickness_mm": 1.2,
+  "edge_thickness_mm": 0.5,
+  "bevel_height_mm": 3.0,
+  "flange_width_mm": 4.0,
+  "flange_height_mm": 2.0,
+  "inner_fillet_mm": 0.8,
+  "cutter_style": "outline_only",
+  "stamp_recess_mm": 3.0,
+  "stamp_wall_thickness_mm": 1.0,
+  "stamp_clearance_mm": 0.4,
+  "stamp_backplate_thickness_mm": 2.0,
+  "bridge_width_mm": 2.5,
+  "bridge_thickness_mm": 2.0
+}

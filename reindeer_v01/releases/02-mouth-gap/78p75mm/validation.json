@@ -1,0 +1,18 @@
+{
+  "valid_cad": true,
+  "watertight": true,
+  "consistent_winding": true,
+  "components": 1,
+  "triangles": 27676,
+  "cad_volume_mm3": 12150.472765595703,
+  "mesh_volume_mm3": 12150.472821208581,
+  "dimensions_mm": [
+    56.92189407348633,
+    77.24998259544373,
+    6.0
+  ],
+  "old_chin_gap_mm": 1.5790705838205337,
+  "new_chin_gap_mm": 2.0389900223925297,
+  "nose_gap_mm": 3.553188649108506,
+  "nominal_smile_center_lift_mm": 0.46
+}

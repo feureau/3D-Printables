@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cad-toolkit"
+version = "0.1.0"
+description = "Parametric build123d CAD & cookie-cutter design toolkit"
+requires-python = ">=3.11"
+dependencies = [
+    "build123d>=0.13.0",
+    "vtracer>=0.6.15",
+    "pillow>=10.0.0",
+    "shapely>=2.0.0",
+    "trimesh>=4.0.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+cad-toolkit = "cad_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

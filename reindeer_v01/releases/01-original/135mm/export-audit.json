@@ -1,0 +1,68 @@
+{
+  "packages": {
+    "objects": 5,
+    "plate_dimensions_mm": [
+      212.704512,
+      176.999952
+    ]
+  },
+  "slicer": {
+    "01_caramel_cutter": {
+      "layers": 120,
+      "last_z_mm": 18.0,
+      "top_path_mm": 913.3749792316202,
+      "top_footprint_coverage_by_island": [
+        0.9999999999999551
+      ]
+    },
+    "02_caramel_embosser": {
+      "layers": 43,
+      "last_z_mm": 6.45,
+      "top_path_mm": 4808.6072619061515,
+      "top_footprint_coverage_by_island": [
+        0.9955704336452441,
+        0.9926691545666778,
+        0.9979329218701831,
+        0.9986110032191986,
+        0.9985204273046747,
+        0.9980584107535195,
+        0.9925615157877524,
+        0.9774869388107397,
+        0.9987201888389472,
+        0.9983802590776472,
+        0.9977771561415388
+      ]
+    },
+    "03_red_cutter": {
+      "layers": 80,
+      "last_z_mm": 12.0,
+      "top_path_mm": 119.98862169752078,
+      "top_footprint_coverage_by_island": [
+        0.9999999999999931
+      ]
+    },
+    "04_embosser_handle": {
+      "layers": 320,
+      "last_z_mm": 48.0,
+      "top_path_mm": 637.9700851854616,
+      "top_footprint_coverage_by_island": [
+        0.9994124575999632
+      ]
+    },
+    "05_red_pusher": {
+      "layers": 267,
+      "last_z_mm": 40.05,
+      "top_path_mm": 196.44802007636997,
+      "top_footprint_coverage_by_island": [
+        0.9991625471242829
+      ]
+    }
+  },
+  "nonadjacent_intersecting_triangle_pairs": {
+    "01_caramel_cutter": 0,
+    "02_caramel_embosser": 0,
+    "03_red_cutter": 0,
+    "04_embosser_handle": 0,
+    "05_red_pusher": 0
+  }
+}

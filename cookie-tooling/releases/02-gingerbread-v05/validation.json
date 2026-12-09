@@ -1,0 +1,120 @@
+{
+  "source_sha256": "37ad8b8880fe41960cb94d7a0afb8a33254f07f41cb7e68bbd343bb015fb23af",
+  "plate_dimensions_mm": [
+    155.27914018261674,
+    50.99806093145112
+  ],
+  "embosser_design": {
+    "lipless": true,
+    "flat_back": true,
+    "clearance_per_side_mm": 0.6987643408669506,
+    "backing_thickness_mm": 3.0,
+    "body_relief_height_mm": 3.0,
+    "bow_boss_height_mm": 3.8,
+    "bow_detail_height_mm": 4.5,
+    "total_height_mm": 7.5,
+    "handle_glue_center_cad_mm": [
+      24.978711234307752,
+      -25.063887135092344
+    ],
+    "handle_min_wall_margin_mm": 3.2050782892700314
+  },
+  "bow_pusher_design": {
+    "clearance_per_side_mm": 0.5498284711628649,
+    "oval_dimensions_mm": [
+      12.699958110800843,
+      5.819648925270457
+    ],
+    "total_height_mm": 40.0
+  },
+  "pass_through_travel": [
+    {
+      "embosser_back_z_mm": 7.5,
+      "max_section_overlap_mm2": 0.0
+    },
+    {
+      "embosser_back_z_mm": 11.0,
+      "max_section_overlap_mm2": 0.0
+    },
+    {
+      "embosser_back_z_mm": 15.0,
+      "max_section_overlap_mm2": 0.0
+    },
+    {
+      "embosser_back_z_mm": 19.0,
+      "max_section_overlap_mm2": 0.0
+    }
+  ],
+  "parts": {
+    "01_main_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 7910,
+      "cad_volume_mm3": 3763.1027116860514,
+      "mesh_volume_mm3": 3763.1028060257486,
+      "dimensions_mm": [
+        44.93956732749939,
+        50.99806109070778,
+        15.0
+      ]
+    },
+    "02_integrated_embosser": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 9572,
+      "cad_volume_mm3": 3582.491309610322,
+      "mesh_volume_mm3": 3582.4913010992827,
+      "dimensions_mm": [
+        37.53964853286743,
+        43.59939217567444,
+        7.5
+      ]
+    },
+    "03_bow_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 4288,
+      "cad_volume_mm3": 683.352904050792,
+      "mesh_volume_mm3": 683.3528697903193,
+      "dimensions_mm": [
+        18.799925804138184,
+        11.92144775390625,
+        10.0
+      ]
+    },
+    "04_embosser_handle": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 764,
+      "cad_volume_mm3": 3946.1632052299105,
+      "mesh_volume_mm3": 3946.1631698791402,
+      "dimensions_mm": [
+        16.0,
+        16.0,
+        45.0
+      ]
+    },
+    "05_bow_pusher": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 1160,
+      "cad_volume_mm3": 4711.298918372608,
+      "mesh_volume_mm3": 4711.298939431324,
+      "dimensions_mm": [
+        14.0,
+        14.0,
+        40.0
+      ]
+    }
+  }
+}

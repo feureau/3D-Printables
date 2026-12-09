@@ -1,0 +1,137 @@
+# **Reindeer V01 — Seated Rudolph**
+
+The cutter and embosser SVG is complete, following our approved seated reindeer design and two-colour overlay construction system.
+
+Download complete design and Codex handoff package (.zip)⁠
+
+## **1. Cookie artwork**
+
+Approved reference
+
+**Approved reference**
+
+Reindeer vector artwork
+
+**Manufacturing artwork**
+
+The antlers are fully supported by the surrounding dough. The ears, legs and hooves are integrated into one continuous silhouette without narrow, unsupported protrusions.
+
+I've symmetrised the artwork and simplified some of the stamped details to accommodate the small cookie size.
+
+**Caramel brown**
+
+Continuous base dough
+
+**Christmas red**
+
+Oval nose overlay
+
+## **2. Combined manufacturing SVG**
+
+Reindeer V01 cutter and embosser profiles
+
+Download Reindeer V01 — Combined SVG⁠
+
+All three physical tools are contained within one SVG file at 1:1 scale.
+
+| Tool                | Function                                            |
+| ------------------- | --------------------------------------------------- |
+| Main cutter         | Complete reindeer silhouette                        |
+| Integrated embosser | Antlers, ears, eyes, muzzle, smile, legs and hooves |
+| Nose cutter         | Oval red dough overlay                              |
+
+The nose does not require its own embosser. There are no recessed inlay pockets.
+
+## **3. Engineering specifications**
+
+| Parameter              | Main cookie | Nose overlay |
+| ---------------------- | ----------- | ------------ |
+| Width                  | 33.38 mm    | 7.30 mm      |
+| Height                 | 45.00 mm    | 4.90 mm      |
+| Dough thickness        | 5 mm        | 1.5 mm       |
+| Cutter wall thickness  | 1.2 mm      | 1.2 mm       |
+| Proposed cutter height | 15 mm       | 10 mm        |
+| Cutting edge thickness | 0.6 mm      | 0.6 mm       |
+| Embosser clearance     | 0.45 mm     | —            |
+| Impression depth       | 0.7 mm      | —            |
+
+Nominal maximum assembled thickness before baking: **6.5 mm**.
+
+## **4. Grayscale height map**
+
+Reindeer grayscale displacement map
+
+**Zero height**
+
+0.0 mm
+
+**Backing plate**
+
+4.0 mm
+
+**Detail relief**
+
+5.0 mm
+
+The established linear grayscale reference range of 0–6.5 mm remains unchanged.
+
+Download 16-bit height map PNG — 2048 × 2048⁠
+
+## **5. Mathematical validation**
+
+The exported SVG geometry was reopened and checked.
+
+| Validation                       | Result    |
+| -------------------------------- | --------- |
+| Continuous base silhouette       | Pass      |
+| Embosser contained within cutter | Pass      |
+| Minimum embosser clearance       | 0.4488 mm |
+| Nose fully supported by base     | Pass      |
+| Nose and stamped detail overlap  | None      |
+| Hollow cutter wall geometry      | Pass      |
+| Closed and valid vector paths    | Pass      |
+| Minimum separation between tools | 5 mm      |
+| Physical testing                 | Pending   |
+
+Some fine details are closer together than our preferred manufacturing spacing. These will need inspection during slicer validation and physical dough testing.
+
+## **6. Codex handoff**
+
+The complete package includes the approved reference, manufacturing geometry, engineering instructions and validation results.
+
+- Combined manufacturing SVG⁠
+- Detailed design specification (.md)⁠
+- Geometry validation report (.json)⁠
+- Complete handoff package (.zip)⁠
+
+The 3D models, dough adhesion and actual breakage resistance remain untested. The design specification documents these limitations for Codex.
+
+## **7. Collection progress**
+
+Gingerbread Man
+
+Designed
+
+Christmas Tree
+
+Designed
+
+Snowman
+
+Designed
+
+Reindeer
+
+Designed
+
+Santa Claus
+
+Next
+
+Nutcracker
+
+Pending
+
+4 of 6 cookie designs developed
+
+**Next design: Santa Claus**, our first larger signature cookie.

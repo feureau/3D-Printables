@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "source_svg": "inputs/gingerbread-v05/gingerbread_combined_grayscale.svg",
+  "units": "mm",
+  "main_cutter": {"group_id": "main_cutter", "height": 15, "wall": 1.2, "edge": 0.6, "taper_height": 3, "rim_height": 3, "rim_outer_offset_from_opening": 3},
+  "embosser": {"group_id": "integrated_embosser", "source_clearance_per_side": 0.45, "clearance_per_side": 0.45, "backing": 4, "body_relief_end_z": 5, "inlay_boss_end_z": 5.8, "inlay_detail_end_z": 6.5, "flange_thickness": 3, "flange_outer_offset_from_opening": 3, "backing_face_to_stop": 9.7, "guide_length": 5.7},
+  "inlays": [{"group_id": "bow_cutter", "boss_group_id": "bow_boss_z4_to5_8", "height": 10, "wall": 1.2, "edge": 0.6, "taper_height": 2, "rim_height": 3, "rim_outer_offset_from_opening": 2.5, "source_clearance_per_side": 0.15, "clearance_per_side": 0.15}],
+  "relief_parameter_map": {"body_relief_z4_to5":"body_relief_end_z","bow_boss_z4_to5_8":"inlay_boss_end_z","bow_detail_z5_8_to6_5":"inlay_detail_end_z"},
+  "dough": {"base_thickness": 5, "inlay_thickness": 1.5, "backing_gap": 0.3},
+  "print_assumptions": {"nozzle_diameter": 0.4, "layer_height_min": 0.12, "layer_height_max": 0.16, "xy_compensation": 0},
+  "validation": {"planar_regression_tolerance": 0.002, "physical_validation": false}
+}
+
+

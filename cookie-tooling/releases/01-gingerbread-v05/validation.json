@@ -1,0 +1,168 @@
+{
+  "source_sha256": "37ad8b8880fe41960cb94d7a0afb8a33254f07f41cb7e68bbd343bb015fb23af",
+  "source": {
+    "main_opening_mm": [
+      38.9406,
+      45.0
+    ],
+    "backing_mm": [
+      38.040000000000006,
+      44.099599999999995
+    ],
+    "backing_clearance_mm": 0.4488033325623259,
+    "source_wall_min_mm": [
+      1.1984479166732156,
+      1.1999089474382898
+    ],
+    "inlays": [
+      {
+        "opening_mm": [
+          13.799999999999997,
+          6.921700000000001
+        ],
+        "boss_mm": [
+          14.099999999999998,
+          7.221499999999999
+        ],
+        "clearance_mm": 0.14972897417635309
+      }
+    ],
+    "backing_face_above_surface_mm": 5.300000000000001,
+    "impressions_mm": {
+      "body_relief_z4_to5": 0.6999999999999993,
+      "bow_boss_z4_to5_8": 1.4999999999999991,
+      "bow_detail_z5_8_to6_5": 2.1999999999999993
+    }
+  },
+  "parts": {
+    "01_main_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 8186,
+      "cad_volume_mm3": 3763.130497865135,
+      "mesh_volume_mm3": 3763.130574706784,
+      "dimensions_mm": [
+        44.93956732749939,
+        50.99806109070778,
+        15.0
+      ],
+      "sections": [
+        {
+          "z_mm": 1.5,
+          "opening_max_error_mm": 2.1629282060618187e-06,
+          "min_wall_mm": 2.9980052008058444
+        },
+        {
+          "z_mm": 11.99,
+          "opening_max_error_mm": 2.1629282060618187e-06,
+          "min_wall_mm": 1.1984482161947054
+        },
+        {
+          "z_mm": 13.5,
+          "opening_max_error_mm": 2.1629282060618187e-06,
+          "min_wall_mm": 0.8974486200447532
+        },
+        {
+          "z_mm": 14.9999,
+          "opening_max_error_mm": 2.1629282060618187e-06,
+          "min_wall_mm": 0.5996206829868883
+        }
+      ]
+    },
+    "02_integrated_embosser": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 14414,
+      "cad_volume_mm3": 15506.714254378887,
+      "mesh_volume_mm3": 15506.714089849747,
+      "dimensions_mm": [
+        44.93956732749939,
+        50.99806109070778,
+        15.199999809265137
+      ]
+    },
+    "03_bow_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 6556,
+      "cad_volume_mm3": 683.3785761184059,
+      "mesh_volume_mm3": 683.3785322656728,
+      "dimensions_mm": [
+        18.799925804138184,
+        11.92144775390625,
+        10.0
+      ],
+      "sections": [
+        {
+          "z_mm": 1.5,
+          "opening_max_error_mm": 1.0524082076807632e-06,
+          "min_wall_mm": 2.498479014026475
+        },
+        {
+          "z_mm": 7.99,
+          "opening_max_error_mm": 1.0593309946852602e-06,
+          "min_wall_mm": 1.1999095878185788
+        },
+        {
+          "z_mm": 9.0,
+          "opening_max_error_mm": 1.0524082076807632e-06,
+          "min_wall_mm": 0.8997949794987729
+        },
+        {
+          "z_mm": 9.9999,
+          "opening_max_error_mm": 1.0631106639819347e-06,
+          "min_wall_mm": 0.5996652508646665
+        }
+      ]
+    }
+  },
+  "assembly": {
+    "stop_contact_mm2": 505.45837592260546,
+    "guide_clearance_mm": 0.4488026266930381,
+    "travel": [
+      {
+        "lift_mm": 0,
+        "max_section_overlap_mm2": 0
+      },
+      {
+        "lift_mm": 3.75,
+        "max_section_overlap_mm2": 0
+      },
+      {
+        "lift_mm": 7.5,
+        "max_section_overlap_mm2": 0
+      },
+      {
+        "lift_mm": 15,
+        "max_section_overlap_mm2": 0
+      }
+    ],
+    "finished_inlay_clearance_mm": [
+      0.1497293017084821
+    ],
+    "relief_intervals_verified": [
+      [
+        0.0,
+        4.0
+      ],
+      [
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        5.8
+      ],
+      [
+        5.8,
+        6.5
+      ]
+    ]
+  }
+}

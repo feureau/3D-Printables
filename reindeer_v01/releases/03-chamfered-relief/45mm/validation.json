@@ -1,0 +1,20 @@
+{
+  "valid_cad": true,
+  "watertight": true,
+  "consistent_winding": true,
+  "components": 1,
+  "triangles": 20228,
+  "cad_volume_mm3": 3565.2573901534006,
+  "mesh_volume_mm3": 3565.257391074096,
+  "dimensions_mm": [
+    31.98407554626465,
+    43.599689304828644,
+    6.0
+  ],
+  "chamfer_mm": 0.3,
+  "root_gap_mm": 2.0235129857153322,
+  "tip_gap_mm": 2.6214188068140825,
+  "smile_to_nose_gap_mm": 0.5689855000000003,
+  "orca_vyper_plate_passed": true,
+  "embosser_sparse_infill_sections": 0
+}

@@ -1,0 +1,107 @@
+{
+  "source_sha256": "e79dcd4eded66455c5de650ed8681a2b67c34c1be06b6414728102d32f5f3759",
+  "source": {
+    "main_opening_mm": [
+      27.5234,
+      45.00004
+    ],
+    "backing_mm": [
+      26.6232942,
+      44.099947900000004
+    ],
+    "backing_clearance_mm": 0.44881175592412414,
+    "source_wall_min_mm": [
+      1.198947331476329
+    ],
+    "inlays": [],
+    "backing_face_above_surface_mm": 5.300000000000001,
+    "impressions_mm": {
+      "vanilla_detail": 0.6999999999999993
+    }
+  },
+  "parts": {
+    "01_vanilla_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 10108,
+      "cad_volume_mm3": 2947.9163527328014,
+      "mesh_volume_mm3": 2947.916293155031,
+      "dimensions_mm": [
+        33.52306771278381,
+        50.99956703186035,
+        15.0
+      ],
+      "sections": [
+        {
+          "z_mm": 1.5,
+          "opening_max_error_mm": 1.8785461541819664e-06,
+          "min_wall_mm": 2.9983137920503764
+        },
+        {
+          "z_mm": 11.99,
+          "opening_max_error_mm": 1.8785463120950373e-06,
+          "min_wall_mm": 1.1989476641692696
+        },
+        {
+          "z_mm": 13.5,
+          "opening_max_error_mm": 1.8785463625338187e-06,
+          "min_wall_mm": 0.8975747195502858
+        },
+        {
+          "z_mm": 14.9999,
+          "opening_max_error_mm": 1.8785463635985732e-06,
+          "min_wall_mm": 0.5996827847099346
+        }
+      ]
+    },
+    "02_vanilla_embosser": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 10256,
+      "cad_volume_mm3": 11929.248643072597,
+      "mesh_volume_mm3": 11929.248480815388,
+      "dimensions_mm": [
+        33.52306771278381,
+        50.99956703186035,
+        13.699999809265137
+      ]
+    }
+  },
+  "assembly": {
+    "stop_contact_mm2": 401.03760327961777,
+    "guide_clearance_mm": 0.44881210487170525,
+    "travel": [
+      {
+        "lift_mm": 0,
+        "max_section_overlap_mm2": 0
+      },
+      {
+        "lift_mm": 3.75,
+        "max_section_overlap_mm2": 0
+      },
+      {
+        "lift_mm": 7.5,
+        "max_section_overlap_mm2": 0
+      },
+      {
+        "lift_mm": 15,
+        "max_section_overlap_mm2": 0
+      }
+    ],
+    "finished_inlay_clearance_mm": [],
+    "relief_intervals_verified": [
+      [
+        0.0,
+        4
+      ],
+      [
+        4,
+        5.0
+      ]
+    ]
+  }
+}

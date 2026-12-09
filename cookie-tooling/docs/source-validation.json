@@ -1,0 +1,43 @@
+{
+  "source_sha256": "37ad8b8880fe41960cb94d7a0afb8a33254f07f41cb7e68bbd343bb015fb23af",
+  "source_canvas_mm": [
+    165,
+    50
+  ],
+  "layout_translations_removed_mm": [
+    0,
+    55,
+    110
+  ],
+  "main_opening_mm": [
+    38.9406,
+    45.0
+  ],
+  "embosser_backing_mm": [
+    38.04,
+    44.0996
+  ],
+  "bow_opening_mm": [
+    13.8,
+    6.9217
+  ],
+  "bow_boss_mm": [
+    14.1,
+    7.2215
+  ],
+  "main_clearance_min_mm": 0.4488033325623259,
+  "inlay_clearance_min_mm": 0.14972897417635309,
+  "main_wall_min_mm": 1.1984479166732156,
+  "bow_wall_min_mm": 1.1999089474382898,
+  "checks": {
+    "backing_in_main_opening": true,
+    "insert_in_boss": true,
+    "body_details_in_backing": true,
+    "boss_in_backing": true,
+    "bow_details_in_boss": true,
+    "body_boss_intersection_area_mm2": 0.0,
+    "main_wall_valid": true,
+    "bow_wall_valid": true
+  },
+  "scope": "Planar source checks only. No new CAD, slicer or physical checks performed."
+}

@@ -1,0 +1,38 @@
+{
+  "revision": "V01",
+  "source": "approved middle seated Rudolph; manually reconstructed, symmetrized and simplified",
+  "units": "mm",
+  "source_svg": "reindeer_v01_combined.svg",
+  "validation_basis": "reparsed serialized SVG paths; layout translations removed for fit checks",
+  "base_opening_mm": [
+    33.384089,
+    45.0
+  ],
+  "nose_opening_mm": [
+    7.300714,
+    4.900479
+  ],
+  "main_embosser_mm": [
+    32.484081,
+    44.09999
+  ],
+  "main_embosser_min_clearance_mm": 0.44880123338258937,
+  "minimum_detail_to_backing_edge_mm": 0.7366140603526656,
+  "nose_overlay_min_setback_from_base_edge_mm": 9.002577199194217,
+  "nose_and_relief_overlap_mm2": 0.0,
+  "all_profiles_valid": true,
+  "base_single_connected": true,
+  "nose_fully_supported": true,
+  "embosser_contained": true,
+  "relief_contained": true,
+  "cutter_wall_holes_each": 1,
+  "layout_min_separation_mm": 5.000000212798042,
+  "nominal_wall_mm": 1.2,
+  "minimum_wall_mm": 1.1997245631737852,
+  "nose_minimum_wall_mm": 1.1994868,
+  "relief_widths_before_union_mm": [
+    0.7801,
+    0.9601
+  ],
+  "physical_validation": "not tested; dough release, adhesion, spread, breakage and CAD/printing pending"
+}

@@ -1,0 +1,46 @@
+{
+  "vanilla": {
+    "opening_dimensions_mm": [
+      27.5234,
+      45.00004
+    ],
+    "opening_area_mm2": 885.8398343046964,
+    "minimum_embosser_clearance_mm": 0.44881097176404117,
+    "minimum_detail_backing_setback_mm": 3.6862256583764053,
+    "minimum_cutter_wall_mm": 1.1992881268940554,
+    "vanilla_cutting_wall_max_delta_mm": 0.0009993143181137594,
+    "vanilla_backing_profile_max_delta_mm": 0.0009620101527912743,
+    "vanilla_relief_profile_max_delta_mm": 0.0009837730280804265
+  },
+  "cocoa": {
+    "opening_dimensions_mm": [
+      20.22948,
+      16.066290000000002
+    ],
+    "opening_area_mm2": 173.42920198915004,
+    "minimum_embosser_clearance_mm": 0.4489891539088579,
+    "minimum_detail_backing_setback_mm": 0.3510048258895697,
+    "minimum_cutter_wall_mm": 1.1971655307924132,
+    "cocoa_cutting_wall_max_delta_mm": 0.0009992505868442057,
+    "cocoa_backing_profile_max_delta_mm": 0.0009843167995231758,
+    "cocoa_relief_profile_max_delta_mm": 0.0009835061560145282
+  },
+  "red": {
+    "opening_dimensions_mm": [
+      22.55914,
+      17.531780000000005
+    ],
+    "opening_area_mm2": 194.92146147029996,
+    "minimum_embosser_clearance_mm": 0.4487729663805514,
+    "minimum_detail_backing_setback_mm": 0.2044751502633203,
+    "minimum_cutter_wall_mm": 1.1952609658658746,
+    "red_cutting_wall_max_delta_mm": 0.0009967991299725445,
+    "red_backing_profile_max_delta_mm": 0.0009321668541943055,
+    "red_relief_profile_max_delta_mm": 0.0009724409553133933
+  },
+  "overlay_outside_base_mm2": {
+    "red": 0.0,
+    "cocoa": 0.0
+  },
+  "overlap_mm2": 0.0
+}

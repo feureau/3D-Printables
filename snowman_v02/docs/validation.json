@@ -1,0 +1,72 @@
+{
+  "source": "snowman_v01_combined.svg (existing artwork, all four openings and detail regions reused)",
+  "units": "mm",
+  "construction": "continuous base with two surface overlays",
+  "dough_pieces": 3,
+  "tool_groups": 6,
+  "assembled_dimensions_mm": [
+    27.5234,
+    45.00004
+  ],
+  "nominal_wall_mm": 1.2,
+  "nominal_clearance_mm": 0.45,
+  "overlay_outside_base_mm2": {
+    "cocoa": 0.0,
+    "red": 0.0
+  },
+  "hat_scarf_overlap_mm2": 0.0,
+  "base_continuous": true,
+  "base_holes": 0,
+  "regions": {
+    "vanilla": {
+      "opening_dimensions_mm": [
+        27.5234,
+        45.00004
+      ],
+      "opening_area_mm2": 885.8398343046948,
+      "backing_connected": true,
+      "minimum_embosser_clearance_mm": 0.4488109717640412,
+      "minimum_detail_backing_setback_mm": 3.6862256583764053,
+      "minimum_cutter_wall_mm": 1.1992881268940552,
+      "backing_contains_all_relief": true,
+      "embosser_inside_opening": true,
+      "dough_thickness_mm": 5,
+      "target_impression_mm": 0.7
+    },
+    "cocoa": {
+      "opening_dimensions_mm": [
+        20.22948,
+        16.066290000000002
+      ],
+      "opening_area_mm2": 173.42920198915024,
+      "backing_connected": true,
+      "minimum_embosser_clearance_mm": 0.44898915390885785,
+      "minimum_detail_backing_setback_mm": 0.3510048258895698,
+      "minimum_cutter_wall_mm": 1.1971655307924132,
+      "backing_contains_all_relief": true,
+      "embosser_inside_opening": true,
+      "dough_thickness_mm": 1.5,
+      "target_impression_mm": 0.4
+    },
+    "red": {
+      "opening_dimensions_mm": [
+        22.55914,
+        17.531780000000005
+      ],
+      "opening_area_mm2": 194.92146147029993,
+      "backing_connected": true,
+      "minimum_embosser_clearance_mm": 0.4487729663805514,
+      "minimum_detail_backing_setback_mm": 0.2044751502633203,
+      "minimum_cutter_wall_mm": 1.1952609658658746,
+      "backing_contains_all_relief": true,
+      "embosser_inside_opening": true,
+      "dough_thickness_mm": 1.5,
+      "target_impression_mm": 0.4
+    }
+  },
+  "physical_validation": false,
+  "base_union_note": "Sub-micron buffer closure of V01 rounded-coordinate seams; no visible geometric alteration.",
+  "overlay_edge_allowance_mm": 0,
+  "orientation": "All manufacturing artwork in contact-face view, finished-cookie preview horizontally reflected.",
+  "depth_control": "Base 0.7 mm; overlay 0.4 mm using shallower press travel; physical testing required."
+}

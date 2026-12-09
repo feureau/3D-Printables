@@ -1,0 +1,70 @@
+{
+  "packages": {
+    "objects": 5,
+    "plate_gaps_mm": [
+      6.0,
+      6.0,
+      6.0,
+      6.0
+    ]
+  },
+  "slicer": {
+    "01_caramel_cutter": {
+      "layers": 100,
+      "last_z_mm": 15.0,
+      "top_path_mm": 306.1420636124259,
+      "top_footprint_coverage_by_island": [
+        0.9999723873930675
+      ]
+    },
+    "02_caramel_embosser": {
+      "layers": 40,
+      "last_z_mm": 6.0,
+      "top_path_mm": 258.2159297652383,
+      "top_footprint_coverage_by_island": [
+        0.7973879045455553,
+        0.7978443944716427,
+        0.7975072243495405,
+        0.797922434770331,
+        0.9114175694705151,
+        0.9919906345248405,
+        0.9712640194744372,
+        0.9975954126393657,
+        0.8885704953264915,
+        0.8600739712602418
+      ]
+    },
+    "03_red_cutter": {
+      "layers": 67,
+      "last_z_mm": 10.05,
+      "top_path_mm": 21.207209273513687,
+      "top_footprint_coverage_by_island": [
+        0.7224881555356851
+      ]
+    },
+    "04_embosser_handle": {
+      "layers": 300,
+      "last_z_mm": 45.0,
+      "top_path_mm": 197.10321307755427,
+      "top_footprint_coverage_by_island": [
+        0.9993920855567913
+      ]
+    },
+    "05_red_pusher": {
+      "layers": 267,
+      "last_z_mm": 40.05,
+      "top_path_mm": 45.99144102521248,
+      "top_footprint_coverage_by_island": [
+        0.9987112058120049
+      ]
+    }
+  },
+  "nonadjacent_intersecting_triangle_pairs": {
+    "01_caramel_cutter": 0,
+    "02_caramel_embosser": 0,
+    "03_red_cutter": 0,
+    "04_embosser_handle": 0,
+    "05_red_pusher": 0
+  },
+  "profile": "Generic CuraEngine planar slicing, 0.4 mm nozzle, 0.15 mm layers, 3 requested walls, supports off. Coverage estimates use a 0.44 mm swept width."
+}

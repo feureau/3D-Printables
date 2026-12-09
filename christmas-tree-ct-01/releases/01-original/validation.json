@@ -1,0 +1,61 @@
+{
+  "main": {
+    "valid_cad": true,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "triangles": 4492,
+    "cad_volume_mm3": 3136.00770092362,
+    "mesh_volume_mm3": 3136.0077216262057,
+    "dimensions_mm": [
+      40.64206552505493,
+      50.999364733695984,
+      15.0
+    ]
+  },
+  "embosser": {
+    "valid_cad": true,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "triangles": 5264,
+    "cad_volume_mm3": 13712.246389276554,
+    "mesh_volume_mm3": 13712.246203361705,
+    "dimensions_mm": [
+      40.64235973358154,
+      50.99997413158417,
+      14.8810396194458
+    ]
+  },
+  "star": {
+    "valid_cad": true,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "triangles": 6848,
+    "cad_volume_mm3": 830.6564134561639,
+    "mesh_volume_mm3": 830.6563816739732,
+    "dimensions_mm": [
+      20.967952728271484,
+      17.78149664402008,
+      10.0
+    ]
+  },
+  "pot": {
+    "valid_cad": true,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "triangles": 4990,
+    "cad_volume_mm3": 863.645308972856,
+    "mesh_volume_mm3": 863.6453372836708,
+    "dimensions_mm": [
+      25.074490547180176,
+      13.904293060302734,
+      10.0
+    ]
+  },
+  "guide_clearance_mm": 0.44895109380556736,
+  "stop_contact_mm2": 426.1015211187686,
+  "background_height_mm": 4.35
+}
