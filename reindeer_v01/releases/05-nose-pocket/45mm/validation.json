@@ -1,0 +1,40 @@
+{
+  "valid_cad": true,
+  "watertight": true,
+  "consistent_winding": true,
+  "components": 1,
+  "triangles": 26384,
+  "cad_volume_mm3": 3675.927077884972,
+  "mesh_volume_mm3": 3675.9270750078845,
+  "dimensions_mm": [
+    31.98407554626465,
+    43.599689304828644,
+    6.0
+  ],
+  "nose_opening_mm": [
+    7.300714,
+    4.900478400000001
+  ],
+  "nose_clearance_per_side_mm": 0.14990075688977286,
+  "minimum_nose_root_to_face_relief_mm": 0.07884389999999897,
+  "smile_to_muzzle_at_root_mm": 2.0247486459716195,
+  "nose_root_chamfer_run_mm": 0.08,
+  "nose_root_chamfer_rise_mm": 0.25,
+  "relief_projection_mm": 3,
+  "intended_impression_depth_mm": 1.5,
+  "intended_dough_thickness_mm": 5,
+  "orca_vyper_slices": {
+    "reindeer_45mm_r05_nose_pocket_embosser_plate.3mf": {
+      "slice_passed": true,
+      "embosser_solid_infill_sections": 28,
+      "embosser_top_surface_sections": 2,
+      "embosser_sparse_infill_sections": 0
+    },
+    "reindeer_45mm_r05_nose_pocket.3mf": {
+      "slice_passed": true,
+      "embosser_solid_infill_sections": 28,
+      "embosser_top_surface_sections": 2,
+      "embosser_sparse_infill_sections": 0
+    }
+  }
+}

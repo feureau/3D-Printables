@@ -38,7 +38,7 @@ def back_and_relief(source, backing_height):
     return section(mesh, backing_height / 2).simplify(.0001), section(mesh, backing_height + 1.5).simplify(.0001)
 
 
-def build_stamp(backing, detail, backing_height, chamfer):
+def build_stamp(backing, detail, backing_height, chamfer, extra_relief=None):
     original_holes = [Polygon(ring) for p in polygons(detail) for ring in p.interiors]
     expanded = detail.buffer(chamfer, quad_segs=8)
     # Adjacent sides can seal off a tiny new pocket at the root. Fill that pocket.
@@ -47,16 +47,25 @@ def build_stamp(backing, detail, backing_height, chamfer):
                         for p in polygons(expanded)])
     check(backing.contains_properly(foot), "Chamfer overtakes the backing edge")
     check(len(polygons(foot)) == len(polygons(detail)), "Chamfer joins adjacent details")
+    transitions = [(detail, foot, CHAMFER_HEIGHT)]
+    if extra_relief is not None:
+        boss, boss_run, boss_rise = extra_relief
+        boss_foot = boss.buffer(boss_run, quad_segs=8)
+        check(backing.contains_properly(boss_foot), "Nose root exceeds backing")
+        check(foot.disjoint(boss_foot), "Nose root touches existing relief")
+        transitions.append((boss, boss_foot, boss_rise))
+
     boundary = Boundary()
     boundary.flat(backing, 0)
     boundary.sides(backing, 0, backing_height)
-    boundary.flat(backing - foot, backing_height)
-    lower_points = set(map(tuple, shapely.get_coordinates(foot)))
-    for triangle in shapely.constrained_delaunay_triangles(foot - detail).geoms:
-        boundary.panel([(x, y, backing_height if (x, y) in lower_points else backing_height + CHAMFER_HEIGHT)
-                        for x, y in list(triangle.exterior.coords)[:-1]])
-    boundary.sides(detail, backing_height + CHAMFER_HEIGHT, backing_height + 3)
-    boundary.flat(detail, backing_height + 3)
+    boundary.flat(backing - unary_union([root for _, root, _ in transitions]), backing_height)
+    for feature, root, rise in transitions:
+        lower_points = set(map(tuple, shapely.get_coordinates(root)))
+        for triangle in shapely.constrained_delaunay_triangles(root - feature).geoms:
+            boundary.panel([(x, y, backing_height if (x, y) in lower_points else backing_height + rise)
+                            for x, y in list(triangle.exterior.coords)[:-1]])
+        boundary.sides(feature, backing_height + rise, backing_height + 3)
+        boundary.flat(feature, backing_height + 3)
     return boundary.finish()
 
 

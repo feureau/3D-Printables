@@ -11,9 +11,8 @@ The [workspace cookie tooling guide](../AGENTS.md) records the shared rules for 
 | 01 | [45 mm](releases/01-original/45mm/), [78.75 mm](releases/01-original/78p75mm/), [135 mm](releases/01-original/135mm/) | Original five-part toolsets |
 | 02 | [45 mm](releases/02-mouth-gap/45mm/), [78.75 mm](releases/02-mouth-gap/78p75mm/) | Wider smile-to-chin gap. The 45 mm Orca project uses 100% embosser infill. |
 | 03 | [Chamfered embossers](releases/03-chamfered-relief/) | Sloped transitions at the relief roots. Use these replacement embossers with your existing cutters, handles and pushers. |
-| 04 | [Latest embossers with larger chamfers](releases/04-larger-chamfer/) | 0.35 mm wide by 0.70 mm high root chamfers. |
-
-Start with revision 04 for the embosser. Its 45 mm Orca project includes the complete set on the saved plate. For the other sizes, import the revision 04 embosser STL in place of the previous object and re-slice. The original paths above remain available for older slicer projects and CAD build scripts.
+| 04 | [Embossers with larger chamfers](releases/04-larger-chamfer/) | 0.35 mm wide by 0.70 mm high root chamfers. |
+| 05 | [45 mm recessed nose](releases/05-nose-pocket/) | The embosser forms a pocket for the red nose. |
 
 ## Parts (`releases/01-original/45mm/reindeer_v01_toolset.3mf`)
 
@@ -75,6 +74,7 @@ A separate `1.75×` XY scale (`58.42 × 78.75 mm` cookie) 5-part set using the *
 ```powershell
 & '.\parametric-cad\.venv\Scripts\python.exe' -B reindeer_v01/build_reindeer_1_75x.py
 ```
+
 
 
 
