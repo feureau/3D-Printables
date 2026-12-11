@@ -1,0 +1,205 @@
+{
+  "artwork_sha256": "53d3369ae23d66a178c0bc783ba48eccc666ce0e00f031e76d7ce1c17bbd26ad",
+  "manufacturing_svg_sha256": "9778ebebde21a6970a631443934029fb431c8811709f78aee0638dc780151951",
+  "cookie_size_mm": [
+    51.2138,
+    60.0
+  ],
+  "coloured_dough_sizes_mm": [
+    [
+      33.410399999999996,
+      14.3699
+    ],
+    [
+      6.700300000000002,
+      5.500300000000003
+    ]
+  ],
+  "stamp_clearance_mm": 0.6990756909559337,
+  "relief_islands": 8,
+  "relief_to_backing_edge_mm": 0.6965252367894861,
+  "chamfers": [
+    {
+      "run_mm": 0.35,
+      "rise_mm": 0.7
+    },
+    {
+      "run_mm": 0.35,
+      "rise_mm": 0.7
+    },
+    {
+      "run_mm": 0.6,
+      "rise_mm": 1.3
+    },
+    {
+      "run_mm": 0.6,
+      "rise_mm": 1.3
+    },
+    {
+      "run_mm": 0.3,
+      "rise_mm": 0.7
+    },
+    {
+      "run_mm": 0.6,
+      "rise_mm": 1.3
+    }
+  ],
+  "handle_center_cad_xy_mm": [
+    26.583262501232905,
+    -35.76908401973878
+  ],
+  "pushers": [
+    {
+      "face_size_mm": [
+        32.01447821131527,
+        13.07927387156036
+      ],
+      "clearance_mm": 0.5490176872127543,
+      "straight_travel_past_edge_mm": 5
+    },
+    {
+      "face_size_mm": [
+        5.599431032327324,
+        4.399901247656505
+      ],
+      "clearance_mm": 0.5499999999999943,
+      "straight_travel_past_edge_mm": 3
+    }
+  ],
+  "parts": {
+    "01_base_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 6500,
+      "cad_volume_mm3": 3594.489781496847,
+      "mesh_volume_mm3": 3594.489526204681,
+      "dimensions_mm": [
+        55.21321439743042,
+        63.99908638000488,
+        15.0
+      ]
+    },
+    "02_base_embosser": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 15234,
+      "cad_volume_mm3": 8884.659186184053,
+      "mesh_volume_mm3": 8884.659257500716,
+      "dimensions_mm": [
+        49.813192784786224,
+        58.59953153133392,
+        6.5
+      ]
+    },
+    "03_base_handle": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 764,
+      "cad_volume_mm3": 3946.1632052299105,
+      "mesh_volume_mm3": 3946.1631698791402,
+      "dimensions_mm": [
+        16.0,
+        16.0,
+        45.0
+      ]
+    },
+    "04_red_cap_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 3310,
+      "cad_volume_mm3": 1176.2093527219215,
+      "mesh_volume_mm3": 1176.2093470866873,
+      "dimensions_mm": [
+        37.41027641296387,
+        18.369701981544495,
+        10.0
+      ]
+    },
+    "05_red_nose_cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 2564,
+      "cad_volume_mm3": 330.6290316575831,
+      "mesh_volume_mm3": 330.6290351345603,
+      "dimensions_mm": [
+        10.700298309326172,
+        9.498849868774414,
+        10.0
+      ]
+    },
+    "06_cap_pusher": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 624,
+      "cad_volume_mm3": 4442.157140709073,
+      "mesh_volume_mm3": 4442.157171259239,
+      "dimensions_mm": [
+        32.01447772979736,
+        13.079273700714111,
+        40.0
+      ]
+    },
+    "07_nose_pusher": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 636,
+      "cad_volume_mm3": 2269.775675699032,
+      "mesh_volume_mm3": 2269.775684422446,
+      "dimensions_mm": [
+        10.0,
+        10.0,
+        40.0
+      ]
+    }
+  },
+  "cap_pocket": {
+    "insert_size_mm": [
+      33.4104014,
+      14.369900000000001
+    ],
+    "pocket_size_mm": [
+      33.7102661,
+      14.669666799999998
+    ],
+    "clearance_per_side_mm": 0.14907259963807706,
+    "face_to_relief_gap_mm": 0.9990359125157647,
+    "root_to_relief_gap_mm": 0.29889725422644303,
+    "chamfer_run_mm": 0.35,
+    "chamfer_rise_mm": 0.7,
+    "projection_mm": 3.5,
+    "target_impression_mm": 1.5,
+    "face_impression_at_target_mm": 1.0
+  },
+  "nose_pocket": {
+    "insert_size_mm": [
+      6.700298400000001,
+      5.500299499999997
+    ],
+    "pocket_size_mm": [
+      7.000183099999997,
+      5.8001919000000015
+    ],
+    "clearance_per_side_mm": 0.14952139473704576,
+    "face_to_relief_gap_mm": 1.1989432757555107,
+    "root_to_relief_gap_mm": 0.4989671272619307,
+    "chamfer_run_mm": 0.35,
+    "chamfer_rise_mm": 0.7,
+    "projection_mm": 3.5,
+    "target_impression_mm": 1.5,
+    "face_impression_at_target_mm": 1.0
+  }
+}

@@ -22,5 +22,5 @@ The release folders hold STL, STEP, 3MF, previews and validation reports. Previo
 
 | Design | Review materials |
 |---|---|
-| Santa Head V01 | [60 mm proposal and component preview](santa-head-v01/README.md) |
+| Santa Head V01 | [60 mm release 06 with original temple curve](santa-head-v01/releases/06-original-temple-curve/README.md) |
 | Full Nutcracker V01 | [85 mm gold-cutout proposal and stamped-red comparison](nutcracker-full-v01/README.md) |

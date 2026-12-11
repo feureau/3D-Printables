@@ -61,18 +61,21 @@ def build_stamp(backing, detail, backing_height, chamfer, extra_relief=None, bac
     return build_stamp_from_roots(backing, backing_height, transitions)
 
 
-def build_stamp_from_roots(backing, backing_height, transitions):
+def build_stamp_from_roots(backing, backing_height, transitions, projections=None):
     boundary = Boundary()
     boundary.flat(backing, 0)
     boundary.sides(backing, 0, backing_height)
     boundary.flat(backing - unary_union([root for _, root, _ in transitions]), backing_height)
-    for feature, root, rise in transitions:
+    if projections is None:
+        projections = [3] * len(transitions)
+    for (feature, root, rise), projection in zip(transitions, projections, strict=True):
+        check(0 < rise < projection, "Relief chamfer rise must be below its tip")
         lower_points = set(map(tuple, shapely.get_coordinates(root)))
         for triangle in shapely.constrained_delaunay_triangles(root - feature).geoms:
             boundary.panel([(x, y, backing_height if (x, y) in lower_points else backing_height + rise)
                             for x, y in list(triangle.exterior.coords)[:-1]])
-        boundary.sides(feature, backing_height + rise, backing_height + 3)
-        boundary.flat(feature, backing_height + 3)
+        boundary.sides(feature, backing_height + rise, backing_height + projection)
+        boundary.flat(feature, backing_height + projection)
     return boundary.finish()
 
 

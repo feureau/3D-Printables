@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "units": "mm",
+  "base_cutter": {
+    "height": 15,
+    "taper_height": 3
+  },
+  "overlay_cutter": {
+    "height": 10,
+    "taper_height": 2
+  },
+  "cutter": {
+    "wall": 1.2,
+    "edge": 0.6,
+    "rim_height": 3,
+    "rim_outer_offset_from_opening": 2
+  },
+  "embosser": {
+    "backing": 3,
+    "relief": 3,
+    "clearance": 0.7,
+    "root_chamfer_options": [
+      [
+        0.6,
+        1.3
+      ],
+      [
+        0.35,
+        0.7
+      ],
+      [
+        0.3,
+        0.7
+      ]
+    ]
+  },
+  "handle": {
+    "base_r": 8,
+    "base_h": 2,
+    "flare_h": 3,
+    "grip_r": 5,
+    "grip_h": 40
+  },
+  "pusher_clearance": 0.55,
+  "cap_pusher": {
+    "shaft_h": 15,
+    "taper_h": 4,
+    "grip_r": 3,
+    "grip_h": 21
+  },
+  "nose_pusher": {
+    "shaft_h": 13,
+    "taper_h": 3,
+    "grip_r": 5,
+    "grip_h": 24
+  },
+  "nose_pocket": {
+    "clearance": 0.15,
+    "projection": 3.5,
+    "impression": 1.5,
+    "tip_gap": 1.2,
+    "chamfer_run": 0.35,
+    "chamfer_rise": 0.7
+  },
+  "cap_pocket": {
+    "clearance": 0.15,
+    "projection": 3.5,
+    "impression": 1.5,
+    "tip_gap": 1.0,
+    "chamfer_run": 0.35,
+    "chamfer_rise": 0.7
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "plates": [
+    {
+      "title": "Base tools",
+      "order": [
+        "02_base_embosser",
+        "01_base_cutter",
+        "03_base_handle"
+      ],
+      "parts": {
+        "02_base_embosser": {
+          "extrusion_layers": 32,
+          "top_z_mm": 6.44,
+          "top_surface_coverage_by_island": [
+            0.9936,
+            0.9992
+          ],
+          "temple_tip_extension_continuous": true,
+          "temple_tip_extension_extrusion_coverage": 1.0,
+          "groove_join_extrusion_coverage": {
+            "temple_to_cap": 1.0,
+            "moustache_to_nose_stamp_left": 1.0,
+            "moustache_to_nose_stamp_right": 1.0
+          },
+          "facial_detail_layer_z_mm": 6.04,
+          "facial_detail_and_boss_coverage_by_island": [
+            0.9942,
+            0.9873,
+            0.9427,
+            0.9433,
+            0.9963,
+            0.9839
+          ]
+        },
+        "01_base_cutter": {
+          "extrusion_layers": 75,
+          "top_z_mm": 15.04,
+          "top_surface_coverage_by_island": [
+            0.9331
+          ]
+        },
+        "03_base_handle": {
+          "extrusion_layers": 225,
+          "top_z_mm": 45.04,
+          "top_surface_coverage_by_island": [
+            0.9965
+          ]
+        }
+      }
+    },
+    {
+      "title": "Overlay cutters and cap pusher",
+      "order": [
+        "04_red_cap_cutter",
+        "05_red_nose_cutter",
+        "06_cap_pusher"
+      ],
+      "parts": {
+        "04_red_cap_cutter": {
+          "extrusion_layers": 50,
+          "top_z_mm": 10.04,
+          "top_surface_coverage_by_island": [
+            0.9289
+          ]
+        },
+        "05_red_nose_cutter": {
+          "extrusion_layers": 50,
+          "top_z_mm": 10.04,
+          "top_surface_coverage_by_island": [
+            0.9174
+          ]
+        },
+        "06_cap_pusher": {
+          "extrusion_layers": 200,
+          "top_z_mm": 40.04,
+          "top_surface_coverage_by_island": [
+            0.9794
+          ]
+        }
+      }
+    },
+    {
+      "title": "Nose pusher",
+      "order": [
+        "07_nose_pusher"
+      ],
+      "parts": {
+        "07_nose_pusher": {
+          "extrusion_layers": 200,
+          "top_z_mm": 40.04,
+          "top_surface_coverage_by_island": [
+            0.9898
+          ]
+        }
+      }
+    }
+  ],
+  "settings": {
+    "print_sequence": "by object",
+    "brim_type": "outer_only",
+    "brim_width": "10",
+    "raft_layers": "0",
+    "enable_support": "0",
+    "layer_height": "0.2",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "printer_settings_id": "Anycubic Vyper 0.4 nozzle - Absolute Extrusion",
+    "filament_settings_id": [
+      "Cold White ABS+ - Vyper 240C"
+    ],
+    "printable_area": [
+      "0x0",
+      "250x0",
+      "250x255",
+      "0x255"
+    ],
+    "extruder_clearance_radius": "65"
+  }
+}

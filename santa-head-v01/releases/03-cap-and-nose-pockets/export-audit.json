@@ -1,0 +1,82 @@
+{
+  "packages": {
+    "objects": 7,
+    "plate_gaps_mm": [
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ]
+  },
+  "slicer": {
+    "01_base_cutter": {
+      "layers": 100,
+      "last_z_mm": 15.0,
+      "top_path_mm": 363.7389005356272,
+      "top_footprint_coverage_by_island": [
+        0.9991963642405886
+      ]
+    },
+    "02_base_embosser": {
+      "layers": 43,
+      "last_z_mm": 6.45,
+      "top_path_mm": 813.7535438736538,
+      "top_footprint_coverage_by_island": [
+        0.9987497279618213,
+        0.9987007581082448
+      ]
+    },
+    "03_base_handle": {
+      "layers": 300,
+      "last_z_mm": 45.0,
+      "top_path_mm": 197.36238462588872,
+      "top_footprint_coverage_by_island": [
+        0.9994350132311306
+      ]
+    },
+    "04_red_cap_cutter": {
+      "layers": 67,
+      "last_z_mm": 10.05,
+      "top_path_mm": 154.0632586084207,
+      "top_footprint_coverage_by_island": [
+        0.9626221741347458
+      ]
+    },
+    "05_red_nose_cutter": {
+      "layers": 67,
+      "last_z_mm": 10.05,
+      "top_path_mm": 21.07843600941365,
+      "top_footprint_coverage_by_island": [
+        0.7229613001723745
+      ]
+    },
+    "06_cap_pusher": {
+      "layers": 267,
+      "last_z_mm": 40.05,
+      "top_path_mm": 70.68994236552916,
+      "top_footprint_coverage_by_island": [
+        0.9976060555530759
+      ]
+    },
+    "07_nose_pusher": {
+      "layers": 267,
+      "last_z_mm": 40.05,
+      "top_path_mm": 48.45069223850709,
+      "top_footprint_coverage_by_island": [
+        0.9991206993996902
+      ]
+    }
+  },
+  "nonadjacent_intersecting_triangle_pairs": {
+    "01_base_cutter": 0,
+    "02_base_embosser": 0,
+    "03_base_handle": 0,
+    "04_red_cap_cutter": 0,
+    "05_red_nose_cutter": 0,
+    "06_cap_pusher": 0,
+    "07_nose_pusher": 0
+  },
+  "profile": "Generic CuraEngine planar slicing, 0.4 mm nozzle, 0.15 mm layers, 3 requested walls, supports off. Coverage estimates use a 0.44 mm swept width."
+}
