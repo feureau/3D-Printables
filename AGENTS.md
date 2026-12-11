@@ -60,10 +60,23 @@ Cut a 3.5 mm green backing sheet and prepare a 1.5 mm top sheet. Replace the sta
 
 ## OrcaSlicer setup and verification
 
-- The workshop baseline is an Anycubic Vyper with ABS+, a 0.4 mm nozzle and 0.20 mm nominal layers. For the saved sequential adhesion profile, start with **By object**, **10 mm outer brim**, **0 mm brim gap**, **20 mm/s first-layer walls and infill**, and **0 mm elephant-foot compensation**. Use the saved **65 mm extruder clearance** on that Vyper profile. Use the actual machine clearance on a different printer. Confirm the build plate and filament profile before slicing.
-- Use **100% infill on the embosser only** as an object override. In Preview, confirm internal solid infill and zero sparse infill in the stamp and inspect continuous paths in the smallest ridges and blade edges. If the preview shows unfilled slivers, compare Apply gap fill Everywhere while holding other settings fixed.
-- For a raft trial on the embosser, use **2 raft layers**, **0.20 mm raft contact Z distance**, **1.5 mm expansion**, **No-brim**, and regular supports off. The raft can roughen the glue face. Check the sliced result and assess release on a trial print.
-- Re-arrange and re-slice after geometry, brim, raft or spacing changes. Check collision clearance for By object. Split across plates if needed. Distinguish saved G-code from model-only or unsliced 3MF files. Generate any new G-code from the exact current project and intended printer profile.
+Use the saved Anycubic Vyper ABS+ setup as the default for new cookie-tooling projects. Select the machine preset `Anycubic Vyper 0.4 nozzle - Absolute Extrusion`, the process preset `0.20mm Standard @Anycubic Vyper - Copy`, and the filament preset `Cold White ABS+ - Vyper 240C`. Use these named presets when starting from an older 3MF and verify the effective values before slicing.
+
+| Setting | ABS+ default |
+|---|---|
+| Print sequence and clearance | **By object**, **65 mm** extruder clearance on this Vyper preset |
+| Nozzle and layer heights | **0.4 mm** nozzle, **0.20 mm** nominal layers, **0.24 mm** first layer |
+| Brim | **No brim**. The saved 5 mm width and 0 mm brim-object gap are inactive in this mode. |
+| Raft | **2 layers**, **0.20 mm** contact Z distance, **1.5 mm** XY expansion |
+| Raft first layer | **90%** density, **2 mm** expansion |
+| Support | Regular support off. Support Top Z Distance is **0.20 mm**. |
+| First-layer movement | **20 mm/s** first-layer speed and **20 mm/s** first-layer infill speed |
+| Elephant-foot compensation | **0 mm** |
+| Temperature on High Temp Plate | **240 °C nozzle and 105 °C bed** on the first and later layers |
+| Walls and infill | Arachne, 3 walls, **15%** process infill |
+
+- Set **100% infill on the embosser** as an object override. In Preview, check solid internal fill, continuous paths across the smallest raised details and blade edges, and raft coverage of the parts. If there are unfilled slivers, compare Apply gap fill Everywhere while holding other settings fixed.
+- Arrange and slice again after geometry, raft, or spacing changes. Check clearance in By object mode and split across plates if needed. Use the actual machine clearance and appropriate plate temperature if the hardware changes. Save the print project and generate G-code from the settings verified for that project.
 
 ## Deliver and verify
 
