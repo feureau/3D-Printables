@@ -38,9 +38,12 @@ def back_and_relief(source, backing_height):
     return section(mesh, backing_height / 2).simplify(.0001), section(mesh, backing_height + 1.5).simplify(.0001)
 
 
-def build_stamp(backing, detail, backing_height, chamfer, extra_relief=None):
+def build_stamp(backing, detail, backing_height, chamfer, extra_relief=None, backing_margin=None):
     original_holes = [Polygon(ring) for p in polygons(detail) for ring in p.interiors]
     expanded = detail.buffer(chamfer, quad_segs=8)
+    if backing_margin is not None:
+        expanded = expanded.intersection(backing.buffer(-backing_margin))
+        check(expanded.contains_properly(detail), "Clipped chamfer must surround each feature")
     # Adjacent sides can seal off a tiny new pocket at the root. Fill that pocket.
     foot = unary_union([Polygon(p.exterior, [ring.coords for ring in p.interiors
                                             if any(h.covers(Polygon(ring).representative_point()) for h in original_holes)])
@@ -55,6 +58,10 @@ def build_stamp(backing, detail, backing_height, chamfer, extra_relief=None):
         check(foot.disjoint(boss_foot), "Nose root touches existing relief")
         transitions.append((boss, boss_foot, boss_rise))
 
+    return build_stamp_from_roots(backing, backing_height, transitions)
+
+
+def build_stamp_from_roots(backing, backing_height, transitions):
     boundary = Boundary()
     boundary.flat(backing, 0)
     boundary.sides(backing, 0, backing_height)
@@ -152,6 +159,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
 
 
 

@@ -1,0 +1,30 @@
+{
+  "provisional_finished_size_mm": [
+    51.214,
+    60
+  ],
+  "continuous_base": true,
+  "red_component_count": 2,
+  "total_dough_components": 3,
+  "red_components": [
+    {
+      "name": "Cap",
+      "width_mm": 33.41,
+      "height_mm": 14.37,
+      "area_mm2": 279.892,
+      "interior_openings": 0,
+      "minimum_aperture_bridge_mm": null,
+      "edge_setback_mm": 3.196
+    },
+    {
+      "name": "Nose",
+      "width_mm": 6.7,
+      "height_mm": 5.5,
+      "area_mm2": 28.924,
+      "interior_openings": 0,
+      "minimum_aperture_bridge_mm": null,
+      "edge_setback_mm": 18.158
+    }
+  ],
+  "artwork_stage": "preview; tooling and physical validation pending"
+}

@@ -1,0 +1,66 @@
+{
+  "provisional_finished_size_mm": [
+    39.305,
+    85
+  ],
+  "continuous_base": true,
+  "red_component_count": 6,
+  "total_dough_components": 7,
+  "red_components": [
+    {
+      "name": "Hat with fleur-de-lis opening",
+      "width_mm": 28.912,
+      "height_mm": 18.477,
+      "area_mm2": 360.821,
+      "interior_openings": 1,
+      "minimum_aperture_bridge_mm": 1.26,
+      "edge_setback_mm": 0.953
+    },
+    {
+      "name": "Jacket 1",
+      "width_mm": 26.172,
+      "height_mm": 10.533,
+      "area_mm2": 41.824,
+      "interior_openings": 0,
+      "minimum_aperture_bridge_mm": null,
+      "edge_setback_mm": 2.742
+    },
+    {
+      "name": "Jacket 2",
+      "width_mm": 15.897,
+      "height_mm": 11.348,
+      "area_mm2": 130.032,
+      "interior_openings": 0,
+      "minimum_aperture_bridge_mm": null,
+      "edge_setback_mm": 0.952
+    },
+    {
+      "name": "Jacket 3",
+      "width_mm": 15.975,
+      "height_mm": 11.342,
+      "area_mm2": 130.461,
+      "interior_openings": 0,
+      "minimum_aperture_bridge_mm": null,
+      "edge_setback_mm": 0.951
+    },
+    {
+      "name": "Jacket 4",
+      "width_mm": 5.935,
+      "height_mm": 2.325,
+      "area_mm2": 6.805,
+      "interior_openings": 0,
+      "minimum_aperture_bridge_mm": null,
+      "edge_setback_mm": 14.071
+    },
+    {
+      "name": "Jacket 5",
+      "width_mm": 25.402,
+      "height_mm": 7.511,
+      "area_mm2": 179.199,
+      "interior_openings": 0,
+      "minimum_aperture_bridge_mm": null,
+      "edge_setback_mm": 0.951
+    }
+  ],
+  "artwork_stage": "preview; tooling and physical validation pending"
+}

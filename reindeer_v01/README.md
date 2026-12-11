@@ -13,6 +13,8 @@ The [workspace cookie tooling guide](../AGENTS.md) records the shared rules for 
 | 03 | [Chamfered embossers](releases/03-chamfered-relief/) | Sloped transitions at the relief roots. Use these replacement embossers with your existing cutters, handles and pushers. |
 | 04 | [Embossers with larger chamfers](releases/04-larger-chamfer/) | 0.35 mm wide by 0.70 mm high root chamfers. |
 | 05 | [45 mm recessed nose](releases/05-nose-pocket/) | The embosser forms a pocket for the red nose. |
+| 06 | [45 mm open smile and larger chamfers](releases/06-open-smile/) | A single smile curve with more nose clearance and larger sloped relief roots. |
+| 07 | [45 mm thicker relief](releases/07-thicker-relief/) | Wider strokes and a smile centred between the nose and muzzle. |
 
 ## Parts (`releases/01-original/45mm/reindeer_v01_toolset.3mf`)
 
@@ -74,6 +76,8 @@ A separate `1.75×` XY scale (`58.42 × 78.75 mm` cookie) 5-part set using the *
 ```powershell
 & '.\parametric-cad\.venv\Scripts\python.exe' -B reindeer_v01/build_reindeer_1_75x.py
 ```
+
+
 
 
 

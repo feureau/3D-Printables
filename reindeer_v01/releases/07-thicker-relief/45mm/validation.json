@@ -1,0 +1,41 @@
+{
+  "valid_cad": true,
+  "watertight": true,
+  "consistent_winding": true,
+  "components": 1,
+  "triangles": 26706,
+  "cad_volume_mm3": 3818.3546481117774,
+  "mesh_volume_mm3": 3818.354666401174,
+  "dimensions_mm": [
+    31.98407554626465,
+    43.599689304828644,
+    6.0
+  ],
+  "smile_clearances_at_root_mm": {
+    "nose": 2.018009591717015,
+    "muzzle": 2.018016643598357
+  },
+  "smile_clearances_at_face_mm": {
+    "nose": 2.5923496894068063,
+    "muzzle": 2.5923510986846248
+  },
+  "stroke_width_increase_mm": 0.24,
+  "smile_lowered_mm": 1.1186841130256653,
+  "lower_muzzle_max_displacement_mm": 0.9500000000000001,
+  "nose_insert_clearance_per_side_mm": 0.14990075619146148,
+  "max_chamfer_run_mm": 0.6,
+  "smile_chamfer_run_mm": 0.27,
+  "chamfer_rise_mm": 1.3,
+  "orca_vyper_slices": {
+    "reindeer_45mm_r07_thicker_relief_embosser_plate.3mf": {
+      "embosser_solid_infill_sections": 39,
+      "slice_passed": true,
+      "embosser_sparse_infill_sections": 0
+    },
+    "reindeer_45mm_r07_thicker_relief.3mf": {
+      "embosser_solid_infill_sections": 40,
+      "slice_passed": true,
+      "embosser_sparse_infill_sections": 0
+    }
+  }
+}
