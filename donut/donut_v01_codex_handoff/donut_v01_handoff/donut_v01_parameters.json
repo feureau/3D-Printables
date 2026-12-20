@@ -1,0 +1,172 @@
+{
+  "revision": "V01",
+  "units": "mm",
+  "geometry_mode": "axisymmetric_revolve",
+  "coordinate_convention": "r is nonnegative radius, z is height above board at full stop; revolve about r=0",
+  "parameters": {
+    "outer_diameter": 45,
+    "cookie_height": 7,
+    "vertical_sidewall_height": 3,
+    "chamfer_radial_run": 4,
+    "chamfer_angle_deg_from_horizontal": 45,
+    "depression_opening_diameter": 14,
+    "depression_floor_diameter": 10,
+    "depression_depth": 2.5,
+    "depression_floor_z": 4.5,
+    "cutter_height": 15,
+    "body_wall": 1.2,
+    "edge_wall": 0.6,
+    "external_taper_height": 3,
+    "grip_rim_height": 3,
+    "grip_extension_beyond_body": 3,
+    "pusher_radial_clearance": 0.45,
+    "stop_flange_thickness": 3
+  },
+  "profiles": {
+    "shared_cutter": {
+      "vertices_r_z_mm": [
+        [
+          22.5,
+          0
+        ],
+        [
+          23.1,
+          0
+        ],
+        [
+          23.7,
+          3
+        ],
+        [
+          23.7,
+          12
+        ],
+        [
+          26.7,
+          12
+        ],
+        [
+          26.7,
+          15
+        ],
+        [
+          22.5,
+          15
+        ]
+      ],
+      "closed": true
+    },
+    "filled_pusher": {
+      "vertices_r_z_mm": [
+        [
+          0,
+          7
+        ],
+        [
+          18.5,
+          7
+        ],
+        [
+          22.05,
+          3.45
+        ],
+        [
+          22.05,
+          15
+        ],
+        [
+          26.7,
+          15
+        ],
+        [
+          26.7,
+          18
+        ],
+        [
+          0,
+          18
+        ]
+      ],
+      "closed": true
+    },
+    "ring_pusher": {
+      "vertices_r_z_mm": [
+        [
+          0,
+          4.5
+        ],
+        [
+          5,
+          4.5
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          18.5,
+          7
+        ],
+        [
+          22.05,
+          3.45
+        ],
+        [
+          22.05,
+          15
+        ],
+        [
+          26.7,
+          15
+        ],
+        [
+          26.7,
+          18
+        ],
+        [
+          0,
+          18
+        ]
+      ],
+      "closed": true
+    }
+  },
+  "ring_curve": {
+    "replace_segment_from": [
+      5,
+      4.5
+    ],
+    "to": [
+      7,
+      7
+    ],
+    "type": "cubic_bezier",
+    "controls_r_z_mm": [
+      [
+        5.666666666666667,
+        4.5
+      ],
+      [
+        6.333333333333333,
+        7
+      ]
+    ]
+  },
+  "derived": {
+    "pusher_guide_diameter": 44.1,
+    "cutter_outer_body_diameter": 47.4,
+    "flange_diameter": 53.4,
+    "pusher_stop_to_top_face": 8,
+    "pusher_stop_to_outer_edge": 11.55,
+    "pusher_stop_to_center_boss": 10.5,
+    "pusher_total_height": 14.55,
+    "ideal_volume_mm3": {
+      "filled": 10069.066254143087,
+      "ring": 9784.752118993209
+    },
+    "equivalent_raw_sheet_mm": {
+      "filled": 6.331028806584363,
+      "ring": 6.152263374485596
+    }
+  }
+}

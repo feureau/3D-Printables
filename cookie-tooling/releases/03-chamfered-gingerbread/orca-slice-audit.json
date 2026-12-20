@@ -1,0 +1,118 @@
+{
+  "settings": {
+    "raft_layers": "2",
+    "raft_contact_distance": "0.2",
+    "raft_expansion": "1.5",
+    "raft_first_layer_density": "90%",
+    "raft_first_layer_expansion": "2",
+    "brim_type": "no_brim",
+    "enable_support": "0",
+    "print_sequence": "by object",
+    "layer_height": "0.2",
+    "curr_bed_type": "High Temp Plate",
+    "use_relative_e_distances": "0"
+  },
+  "plates": [
+    {
+      "title": "Main cutter, embosser and handle",
+      "order": [
+        "02_integrated_embosser",
+        "01_main_cutter",
+        "04_embosser_handle"
+      ],
+      "parts": {
+        "02_integrated_embosser": {
+          "model_layers": 37,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 0,
+          "top_coverage_by_feature": [
+            0.9802,
+            0.9792,
+            0.9803,
+            0.9838
+          ],
+          "intermediate_sections": {
+            "6.0": {
+              "layer_z_mm": 6.74,
+              "coverage_by_feature": [
+                0.9871,
+                0.9757,
+                0.9756,
+                0.981,
+                0.9758,
+                0.9718,
+                0.9866,
+                0.9757,
+                0.9819,
+                0.9862,
+                0.9753
+              ]
+            },
+            "6.6": {
+              "layer_z_mm": 7.34,
+              "coverage_by_feature": [
+                0.9796
+              ]
+            }
+          }
+        },
+        "01_main_cutter": {
+          "model_layers": 75,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 2,
+          "top_coverage_by_feature": [
+            0.938
+          ]
+        },
+        "04_embosser_handle": {
+          "model_layers": 225,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 213,
+          "top_coverage_by_feature": [
+            0.9965
+          ]
+        }
+      }
+    },
+    {
+      "title": "Bow cutter and pusher",
+      "order": [
+        "03_bow_cutter",
+        "05_bow_pusher"
+      ],
+      "parts": {
+        "03_bow_cutter": {
+          "model_layers": 50,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 0,
+          "top_coverage_by_feature": [
+            0.9356
+          ]
+        },
+        "05_bow_pusher": {
+          "model_layers": 200,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 128,
+          "top_coverage_by_feature": [
+            0.9903
+          ]
+        }
+      }
+    }
+  ]
+}

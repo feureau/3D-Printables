@@ -1,0 +1,87 @@
+{
+  "revision": "V02",
+  "status": "2D geometry validated; 3D and physical testing pending",
+  "units": "mm",
+  "cookie_size_mm": [
+    30.3999,
+    45
+  ],
+  "closed_exported_paths": 10,
+  "all_exported_regions_valid": true,
+  "svg_min_group_gap_mm": 5.2316,
+  "main_plate_radial_clearance_mm": 0.44926,
+  "minimum_base_rim_around_pockets_mm": 1.3483,
+  "hat_insert_clearance_mm": 0.15,
+  "uniform_insert_clearance_mm": 0.1497,
+  "minimum_base_relief_to_pocket_mm": 0.8905,
+  "pocket_bosses_within_plate": true,
+  "no_base_relief_pocket_overlap": true,
+  "finishing_relief_contained_in_inserts": true,
+  "motif_clearances": {
+    "natural": {
+      "minimum_distinct_motif_clear_gap_mm": 0.9716,
+      "limiting_pair": [
+        "eye_R",
+        "moustache"
+      ],
+      "minimum_relief_to_dough_edge_mm": 1.2496,
+      "limiting_edge_feature": "boots",
+      "motifs_below_preferred_1mm": [
+        {
+          "pair": [
+            "eye_L",
+            "moustache"
+          ],
+          "gap_mm": 0.9716
+        },
+        {
+          "pair": [
+            "eye_R",
+            "moustache"
+          ],
+          "gap_mm": 0.9716
+        }
+      ]
+    },
+    "hat": {
+      "minimum_distinct_motif_clear_gap_mm": 1.0556,
+      "limiting_pair": [
+        "fleur",
+        "hat_band"
+      ],
+      "minimum_relief_to_dough_edge_mm": 0.9812,
+      "limiting_edge_feature": "hat_band",
+      "motifs_below_preferred_1mm": []
+    },
+    "uniform": {
+      "minimum_distinct_motif_clear_gap_mm": 0.975,
+      "limiting_pair": [
+        "braid_2",
+        "buckle"
+      ],
+      "minimum_relief_to_dough_edge_mm": 0.825,
+      "limiting_edge_feature": "buckle",
+      "motifs_below_preferred_1mm": [
+        {
+          "pair": [
+            "braid_2",
+            "buckle"
+          ],
+          "gap_mm": 0.975
+        }
+      ]
+    }
+  },
+  "pocket_area_mm2": {
+    "hat": 194.69857908309427,
+    "uniform": 288.2028442303037
+  },
+  "nominal_displaced_dough_mm3": 724.3521349700969,
+  "base_area_mm2": 1135.4103454478661,
+  "notes": [
+    "Gap checks are between named distinct motifs; intentional connected details are excluded (jaw outline/dividers, braid/buttons, boot outline/seam).",
+    "Intra-motif line-width at acute filled ornamental tips and physical print/bake detail retention are not exhaustively verified.",
+    "Edge setback target 2 mm is not achieved everywhere; narrowest measured edge setbacks listed above.",
+    "SVG group placement is not an STL print arrangement."
+  ]
+}

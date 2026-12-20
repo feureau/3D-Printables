@@ -1,0 +1,133 @@
+{
+  "source_sha256": "37ad8b8880fe41960cb94d7a0afb8a33254f07f41cb7e68bbd343bb015fb23af",
+  "cookie_size_mm": [
+    38.9406,
+    45.0
+  ],
+  "stamp": {
+    "valid_cad": true,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "triangles": 17432,
+    "cad_volume_mm3": 3726.355654020226,
+    "mesh_volume_mm3": 3726.355684724181,
+    "dimensions_mm": [
+      37.53961896896362,
+      43.599417209625244,
+      7.5
+    ]
+  },
+  "backing_mm": 3,
+  "body_projection_mm": 3,
+  "bow_pocket_projection_mm": 3.8,
+  "bow_detail_projection_mm": 4.5,
+  "body_nominal_ridge_mm": 1.6,
+  "bow_outer_nominal_ridge_mm": 1.6,
+  "bow_centre_nominal_ridge_mm": 1.2,
+  "stamp_sliding_clearance_mm": 0.6994892011633378,
+  "bow_inlay_clearance_mm": 0.14947533852883949,
+  "minimum_bow_to_body_root_gap_mm": 1.085491696303925,
+  "handle_glue_center_xy_mm": [
+    25.021288777358606,
+    -25.063923685653513
+  ],
+  "body_chamfers": [
+    {
+      "run_mm": 0.6,
+      "rise_mm": 1.3,
+      "root_gap_mm": 4.943648957424955
+    },
+    {
+      "run_mm": 0.6,
+      "rise_mm": 1.3,
+      "root_gap_mm": 4.943648957424955
+    },
+    {
+      "run_mm": 0.6,
+      "rise_mm": 1.3,
+      "root_gap_mm": 0.800667964249186
+    },
+    {
+      "run_mm": 0.6,
+      "rise_mm": 1.3,
+      "root_gap_mm": 0.800667964249186
+    },
+    {
+      "run_mm": 0.6,
+      "rise_mm": 1.3,
+      "root_gap_mm": 0.8006679642491861
+    },
+    {
+      "run_mm": 0.6,
+      "rise_mm": 1.3,
+      "root_gap_mm": 10.460243774106928
+    },
+    {
+      "run_mm": 0.6,
+      "rise_mm": 1.3,
+      "root_gap_mm": 10.460243774106932
+    },
+    {
+      "run_mm": 0.35,
+      "rise_mm": 0.7,
+      "root_gap_mm": 0.2750008275223435
+    },
+    {
+      "run_mm": 0.35,
+      "rise_mm": 0.7,
+      "root_gap_mm": 0.27500097718629246
+    },
+    {
+      "run_mm": 0.35,
+      "rise_mm": 0.7,
+      "root_gap_mm": 0.2750008275223435
+    }
+  ],
+  "bow_detail_chamfers": [
+    {
+      "run_mm": 0.12,
+      "rise_mm": 0.28,
+      "root_gap_mm": 0.19558531741843646
+    },
+    {
+      "run_mm": 0.08,
+      "rise_mm": 0.24,
+      "root_gap_mm": 0.14076830765902315
+    },
+    {
+      "run_mm": 0.08,
+      "rise_mm": 0.24,
+      "root_gap_mm": 0.14076830765902315
+    },
+    {
+      "run_mm": 0.12,
+      "rise_mm": 0.28,
+      "root_gap_mm": 0.19558531741843646
+    }
+  ],
+  "bow_root_chamfer_mm": [
+    0.35,
+    0.7
+  ],
+  "eyes": [
+    {
+      "rise_mm": 0.25169399101287127,
+      "revision_02_gap_mm": 0.9748921516218243,
+      "revision_03_gap_mm": 0.725131558222841,
+      "revision_04_gap_mm": 0.9748921517555353
+    },
+    {
+      "rise_mm": 0.25193471228703856,
+      "revision_02_gap_mm": 0.9748921516218243,
+      "revision_03_gap_mm": 0.724892151621825,
+      "revision_04_gap_mm": 0.9748921516831714
+    }
+  ],
+  "waves": {
+    "cycles_per_stroke": 1,
+    "face_width_mm": 1.6,
+    "cuff_amplitude_mm": 0.8,
+    "ankle_amplitude_mm": 0.78
+  }
+}

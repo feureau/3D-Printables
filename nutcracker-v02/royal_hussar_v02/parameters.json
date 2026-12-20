@@ -1,0 +1,112 @@
+{
+  "revision": "V02",
+  "units": "mm",
+  "source_svg": "royal_hussar_v02_combined.svg",
+  "coordinate_convention": "SVG contact-side view, mirror x about 16 mm from assembled artwork; groups translated for display, remove translations before CAD alignment; convert SVG y-down to CAD y-up consistently",
+  "cookie": {
+    "raw_height": 45,
+    "raw_width": 30.3999,
+    "base_thickness": 5,
+    "inlay_thickness": 1.5,
+    "pocket_depth": 1.5,
+    "remaining_backing": 3.5
+  },
+  "cutters": {
+    "main_height": 15,
+    "inlay_height": 10,
+    "wall_thickness": 1.2,
+    "edge_thickness": 0.6,
+    "edge_taper_height": 3,
+    "taper": "external only; maintain inner contour"
+  },
+  "main_embosser": {
+    "backing_z": 4,
+    "normal_relief_z": 5,
+    "pocket_boss_z": 5.8,
+    "backing_face_above_worktop_at_stop": 5.3,
+    "normal_tip_above_worktop": 4.3,
+    "boss_tip_above_worktop": 3.5,
+    "flange_stop_underside_to_backing_face": 9.7
+  },
+  "finishing_embosser": {
+    "backing_z": 4,
+    "detail_z": 5,
+    "backing_face_above_worktop_at_stop": 5.6,
+    "detail_tip_above_worktop": 4.6,
+    "flange_stop_underside_to_backing_face": 9.4,
+    "clearance_above_nominal_surface": 0.6
+  },
+  "clearances": {
+    "main_plate_per_side": 0.45,
+    "insert_per_side": 0.15,
+    "distinct_motif_gap_preferred": 1.0,
+    "distinct_motif_gap_minimum": 0.8
+  },
+  "svg_groups": {
+    "main_cutter": {
+      "translation_mm": [
+        2.399971540513768,
+        3.199999675605668
+      ],
+      "local_bounds_mm": [
+        -0.3999715405137678,
+        -1.199999675605668,
+        32.39997154051377,
+        46.2
+      ]
+    },
+    "main_pocket_embosser": {
+      "translation_mm": [
+        38.749914346812076,
+        1.5499998783520925
+      ],
+      "local_bounds_mm": [
+        1.2500287342154621,
+        0.4500001216479075,
+        30.749971265784538,
+        44.55
+      ]
+    },
+    "hat_inlay_cutter": {
+      "translation_mm": [
+        69.9997547522118,
+        1.699999270112643
+      ],
+      "local_bounds_mm": [
+        4.700130860384814,
+        0.30000072988735704,
+        27.29986913961519,
+        13.099999827823721
+      ]
+    },
+    "uniform_inlay_cutter": {
+      "translation_mm": [
+        101.04962389182698,
+        -21.650080115366123
+      ],
+      "local_bounds_mm": [
+        1.4499999999999993,
+        23.650080115366123,
+        30.55,
+        37.7
+      ]
+    },
+    "registered_finishing_embosser": {
+      "translation_mm": [
+        135.54959515761152,
+        1.5499998783520925
+      ],
+      "local_bounds_mm": [
+        1.2500287342154621,
+        0.4500001216479075,
+        30.749971265784538,
+        44.55
+      ]
+    }
+  },
+  "export": [
+    "STL",
+    "STEP",
+    "optional 3MF"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "1": [
+    "02_base_embosser",
+    "01_base_cutter",
+    "03_base_handle"
+  ],
+  "coverage_below_85_percent": [
+    1
+  ],
+  "scoring_edge_top_coverage": [
+    0.834339307512344,
+    0.9355057602512682,
+    0.9625270786468972
+  ],
+  "2": [
+    "04_red_cap_cutter",
+    "05_red_nose_cutter",
+    "06_cap_pusher"
+  ],
+  "3": [
+    "07_nose_pusher"
+  ]
+}

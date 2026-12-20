@@ -1,0 +1,344 @@
+{
+  "vanilla": {
+    "roots": [
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.201226432104619,
+        "root_gap_mm": 2.0014321126769317
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.201226432104619,
+        "root_gap_mm": 2.0014321126769317
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.9830497935540445,
+        "root_gap_mm": 2.783049793561571
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.9830497935540445,
+        "root_gap_mm": 2.783049793561571
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.2068307111312544,
+        "root_gap_mm": 2.0072662613838714
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.207623364660007,
+        "root_gap_mm": 2.0079609846633852
+      }
+    ],
+    "foot_radius": 10,
+    "centre": [
+      -19.711080755891594,
+      -47.15241103292143
+    ],
+    "from_left_top": [
+      19.344847318290135,
+      46.52367341643228
+    ],
+    "cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 8604,
+      "cad_volume_mm3": 4213.6726528922445,
+      "mesh_volume_mm3": 4213.672655665151,
+      "dimensions_mm": [
+        45.755691051483154,
+        70.99907279014587,
+        15.0
+      ],
+      "size": [
+        45.755691051483154,
+        70.99907279014587,
+        15.0
+      ]
+    },
+    "embosser": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 6906,
+      "cad_volume_mm3": 5398.947812621027,
+      "mesh_volume_mm3": 5398.947864295851,
+      "dimensions_mm": [
+        38.35585689544678,
+        63.59982377290726,
+        6.0
+      ],
+      "size": [
+        38.35585689544678,
+        63.59982377290726,
+        6.0
+      ]
+    },
+    "handle": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 764,
+      "cad_volume_mm3": 5855.934578750148,
+      "mesh_volume_mm3": 5855.934506439385,
+      "dimensions_mm": [
+        20.0,
+        20.0,
+        45.0
+      ],
+      "size": [
+        20.0,
+        20.0,
+        45.0
+      ]
+    },
+    "foot_margin": 7.071835261555036,
+    "clearances": [
+      0.6982623757295602,
+      0.6982623757295602,
+      0.6982623757295602
+    ]
+  },
+  "cocoa": {
+    "roots": [
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.2038481739999236,
+        "root_gap_mm": 2.0038736985816
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.2038481739999236,
+        "root_gap_mm": 2.0038736985816
+      }
+    ],
+    "foot_radius": 6.0,
+    "centre": [
+      -17.862937197830128,
+      -8.60894664944005
+    ],
+    "from_left_top": [
+      13.74018621129509,
+      7.979279813488733
+    ],
+    "cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 4716,
+      "cad_volume_mm3": 1437.463975405828,
+      "mesh_volume_mm3": 1437.4640256605555,
+      "dimensions_mm": [
+        34.21935600042343,
+        28.205846071243286,
+        10.0
+      ],
+      "size": [
+        34.21935600042343,
+        28.205846071243286,
+        10.0
+      ]
+    },
+    "embosser": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 2562,
+      "cad_volume_mm3": 1086.2598435182706,
+      "mesh_volume_mm3": 1086.2598545216852,
+      "dimensions_mm": [
+        27.819971084594727,
+        21.731747090816498,
+        6.0
+      ],
+      "size": [
+        27.819971084594727,
+        21.731747090816498,
+        6.0
+      ]
+    },
+    "handle": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 764,
+      "cad_volume_mm3": 2359.2216775897473,
+      "mesh_volume_mm3": 2359.2216787100883,
+      "dimensions_mm": [
+        12.0,
+        12.0,
+        35.0
+      ],
+      "size": [
+        12.0,
+        12.0,
+        35.0
+      ]
+    },
+    "foot_margin": 1.1686043030804372,
+    "clearances": [
+      0.6991415384505179,
+      0.6991415384505179,
+      0.6991415384505179
+    ]
+  },
+  "red": {
+    "roots": [
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.2316666585098104,
+        "root_gap_mm": 2.0318422630829507
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.2030699937689815,
+        "root_gap_mm": 2.0030865621851865
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.200526600291165,
+        "root_gap_mm": 2.0009570378559487
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.200486759922098,
+        "root_gap_mm": 2.0009570378559487
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.2030699937689815,
+        "root_gap_mm": 2.0030865621851865
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.200486759922098,
+        "root_gap_mm": 2.00154193947338
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.2931337537180694,
+        "root_gap_mm": 2.093577562621969
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.2004697485986524,
+        "root_gap_mm": 2.000683062159147
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.2004697485986524,
+        "root_gap_mm": 2.000683062159147
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.427797516557038,
+        "root_gap_mm": 2.2281321331956434
+      },
+      {
+        "run_mm": 0.6,
+        "rise_mm": 1.3,
+        "tip_gap_mm": 3.2006866095972475,
+        "root_gap_mm": 2.0017341416551653
+      }
+    ],
+    "foot_radius": 5.0,
+    "centre": [
+      -29.900928198907,
+      -48.619599269983865
+    ],
+    "from_left_top": [
+      6.460066224233056,
+      17.33708604010369
+    ],
+    "cutter": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 5864,
+      "cad_volume_mm3": 1700.6018882668,
+      "mesh_volume_mm3": 1700.6019704842183,
+      "dimensions_mm": [
+        37.58503496646881,
+        30.323137283325195,
+        10.0
+      ],
+      "size": [
+        37.58503496646881,
+        30.323137283325195,
+        10.0
+      ]
+    },
+    "embosser": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 7376,
+      "cad_volume_mm3": 1268.5782090311402,
+      "mesh_volume_mm3": 1268.578223684061,
+      "dimensions_mm": [
+        31.184953212738037,
+        23.84014129638672,
+        6.0
+      ],
+      "size": [
+        31.184953212738037,
+        23.84014129638672,
+        6.0
+      ]
+    },
+    "handle": {
+      "valid_cad": true,
+      "watertight": true,
+      "consistent_winding": true,
+      "components": 1,
+      "triangles": 764,
+      "cad_volume_mm3": 1454.3039815615014,
+      "mesh_volume_mm3": 1454.3039896841328,
+      "dimensions_mm": [
+        10.0,
+        10.0,
+        35.0
+      ],
+      "size": [
+        10.0,
+        10.0,
+        35.0
+      ]
+    },
+    "foot_margin": 0.8599596917912563,
+    "clearances": [
+      0.6981862146637058,
+      0.6981862146637058,
+      0.6981862146637058
+    ]
+  }
+}

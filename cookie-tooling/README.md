@@ -5,7 +5,10 @@
 | Revision | Files | Configuration |
 |---|---|---|
 | 01 | [Original exports](releases/01-gingerbread-v05/) | Original three-part fixed-stop design |
-| 02 | [Current Orca project](releases/02-gingerbread-v05/gingerbread_v05_v2_toolset.3mf) | Five parts with a lipless stamp, separate handle, and bow pusher |
+| 02 | [Previous Orca project](releases/02-gingerbread-v05/gingerbread_v05_v2_toolset.3mf) | Five parts with a lipless stamp, separate handle, and bow pusher |
+| 03 | [Previous Orca project](releases/03-chamfered-gingerbread/gingerbread_45mm_r03_vyper.3mf) · [Replacement embosser](releases/03-chamfered-gingerbread/README.md) | Thicker chamfered relief and the saved ABS+ raft process |
+| 04 | [Previous Orca project](releases/04-eye-spacing-and-wiggles/gingerbread_45mm_r04_vyper.3mf) · [Replacement embosser](releases/04-eye-spacing-and-wiggles/README.md) | Restored eye spacing and broader cuff and ankle waves |
+| **05** | [Current Orca project](releases/05-larger-gap-and-waves/gingerbread_45mm_r05_vyper.3mf) · [Replacement embosser](releases/05-larger-gap-and-waves/README.md) | 1.25 mm eye-to-smile gap and deeper cuff and ankle waves |
 
 The revision 02 folder also contains a [standalone bow pusher Orca project](releases/02-gingerbread-v05/gingerbread_ribbonpusher_v05_v2_toolset.3mf). Its newer adhesion settings are specific to the standalone project. Prior slices are in [revision 02 print jobs](releases/02-gingerbread-v05/print-jobs/).
 
@@ -29,6 +32,15 @@ The offline export audit uses Blender 5.3.0 and CuraEngine from UltiMaker Cura 5
 ```
 
 For the existing shared environment, substitute `..\parametric-cad\.venv\Scripts\python.exe` for the project-local executable. Repeat the export audit after each rebuild to refresh the slicer and collision results.
+
+## Rebuild revision 03
+
+From the 3D Printables root, run the CAD builder and then the Orca project builder. Slice both plates in Orca and pass the saved sliced 3MF path to the Orca builder to run the audit.
+
+```powershell
+& '.\parametric-cad\.venv\Scripts\python.exe' -B cookie-tooling/build_gingerbread_r03.py
+& '.\parametric-cad\.venv\Scripts\python.exe' -B cookie-tooling/build_gingerbread_r03_orca.py
+```
 
 ## Design contract
 

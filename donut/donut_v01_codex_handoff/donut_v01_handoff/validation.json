@@ -1,0 +1,30 @@
+{
+  "status": "2D section checks passed; CAD solid and physical tests pending",
+  "checks": {
+    "three_closed_valid_radial_regions": true,
+    "cutter_opening_diameter_mm": 45,
+    "guide_diameter_mm": 44.1,
+    "radial_clearance_mm": 0.45,
+    "no_section_area_interference_at_stop_and_101_sampled_positions_per_variant": true,
+    "stop_contact_z_mm": 15,
+    "min_ring_floor_mm": 4.5,
+    "top_face_z_mm": 7,
+    "chamfer_angle_deg": 45,
+    "actual_pusher_edge_z_mm": 3.45,
+    "ideal_cookie_outer_edge_z_mm": 3,
+    "svg_group_count": 3
+  },
+  "ideal_dough_volume_mm3": {
+    "filled": 10069.066254143087,
+    "ring": 9784.752118993209
+  },
+  "ideal_equivalent_sheet_mm": {
+    "filled": 6.331028806584363,
+    "ring": 6.152263374485596
+  },
+  "limitations": [
+    "Sampled ring cubic polygon used for 2D collision checks; exact Bezier is in SVG and JSON.",
+    "The 0.45 mm annular clearance is not a forming surface; dough may flash or bulge. Nominal cookie shape extrapolates chamfer through this gap.",
+    "No physical, 3D BREP, mesh or slicer tests performed."
+  ]
+}

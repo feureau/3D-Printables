@@ -1,0 +1,165 @@
+{
+  "settings": {
+    "raft_layers": "2",
+    "raft_contact_distance": "0.2",
+    "raft_expansion": "1.5",
+    "raft_first_layer_density": "90%",
+    "raft_first_layer_expansion": "2",
+    "brim_type": "no_brim",
+    "enable_support": "0",
+    "print_sequence": "by object",
+    "layer_height": "0.2",
+    "curr_bed_type": "High Temp Plate",
+    "use_relative_e_distances": "0"
+  },
+  "plates": [
+    {
+      "title": "Vanilla base",
+      "order": [
+        "02_vanilla_embosser",
+        "01_vanilla_cutter",
+        "03_vanilla_handle"
+      ],
+      "parts": {
+        "02_vanilla_embosser": {
+          "model_layers": 30,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 0,
+          "top_coverage_by_feature": [
+            0.9387,
+            0.9388,
+            0.9875,
+            0.988,
+            0.948,
+            0.9692
+          ]
+        },
+        "01_vanilla_cutter": {
+          "model_layers": 75,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 2,
+          "top_coverage_by_feature": [
+            0.9665
+          ]
+        },
+        "03_vanilla_handle": {
+          "model_layers": 225,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 213,
+          "top_coverage_by_feature": [
+            0.9965
+          ]
+        }
+      }
+    },
+    {
+      "title": "Cocoa hat",
+      "order": [
+        "05_cocoa_embosser",
+        "04_cocoa_cutter",
+        "06_cocoa_handle"
+      ],
+      "parts": {
+        "05_cocoa_embosser": {
+          "model_layers": 30,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 0,
+          "top_coverage_by_feature": [
+            0.9924,
+            0.9925
+          ]
+        },
+        "04_cocoa_cutter": {
+          "model_layers": 50,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 0,
+          "top_coverage_by_feature": [
+            0.9331
+          ]
+        },
+        "06_cocoa_handle": {
+          "model_layers": 168,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 83,
+          "top_coverage_by_feature": [
+            0.9781
+          ]
+        }
+      }
+    },
+    {
+      "title": "Red scarf",
+      "order": [
+        "08_red_embosser",
+        "07_red_cutter",
+        "09_red_handle"
+      ],
+      "parts": {
+        "08_red_embosser": {
+          "model_layers": 30,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 0,
+          "top_coverage_by_feature": [
+            0.9737,
+            0.9735,
+            0.9807,
+            0.988,
+            0.9891,
+            0.9798,
+            0.9635,
+            0.9732,
+            0.9864,
+            0.9785,
+            0.9797,
+            0.9794,
+            0.9803,
+            0.9695
+          ]
+        },
+        "07_red_cutter": {
+          "model_layers": 50,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 0,
+          "top_coverage_by_feature": [
+            0.9335
+          ]
+        },
+        "09_red_handle": {
+          "model_layers": 165,
+          "raft_z_mm": [
+            0.24,
+            0.54
+          ],
+          "sparse_infill_layers": 7,
+          "top_coverage_by_feature": [
+            0.9845
+          ]
+        }
+      }
+    }
+  ]
+}

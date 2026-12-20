@@ -1,0 +1,27 @@
+# ---- Python bytecode and tooling caches (regenerated on every run) ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Virtual environments (rebuild from cookie-tooling/requirements.txt) ----
+.venv/
+venv/
+
+# ---- OrcaSlicer / Cura CLI debug output (00000.log style) ----
+*.log
+
+# ---- Editor and OS junk ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# NOTE: release deliverables are deliberately NOT ignored.
+# *.3mf, *.stl, *.step, *.gcode, *.svg, *.png, *.json and *.md under
+# releases/, inputs/, docs/ and config/ are tracked project output.

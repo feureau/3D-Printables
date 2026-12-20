@@ -40,6 +40,8 @@ def xml(node):
     return ET.tostring(node, encoding="UTF-8", xml_declaration=True)
 
 
+overrides = {}
+ 
 def main():
     with ZipFile(TEMPLATE) as archive:
         model = ET.fromstring(archive.read(MODEL))
@@ -59,6 +61,10 @@ def main():
     stride_x = (max(x for x, _ in bed)-min(x for x, _ in bed))*1.2
     stride_y = (max(y for _, y in bed)-min(y for _, y in bed))*1.2
     profile.update(print_sequence="by object", brim_type="outer_only", brim_width="10", enable_support="0", raft_layers="0")
+    profile.update(overrides)
+    if overrides:
+        changed = set(profile["different_settings_to_system"][0].split(";")) | overrides.keys()
+        profile["different_settings_to_system"][0] = ";".join(sorted(changed))
     stored = model.find(CORE + "resources")
     build = model.find(CORE + "build")
     stored.clear()
@@ -146,6 +152,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
 
 
 

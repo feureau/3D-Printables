@@ -1,0 +1,18 @@
+{
+  "valid_cad": true,
+  "watertight": true,
+  "consistent_winding": true,
+  "components": 1,
+  "triangles": 2348,
+  "cad_volume_mm3": 525.0331808501181,
+  "mesh_volume_mm3": 525.0331747110376,
+  "dimensions_mm": [
+    13.100301742553711,
+    11.897979736328125,
+    10.0
+  ],
+  "wall_mm": 1.6,
+  "rim_offset_mm": 3.2,
+  "edge_mm": 0.6,
+  "insert_clearance_mm": 0.14952067398504154
+}

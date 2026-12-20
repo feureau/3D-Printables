@@ -1,0 +1,28 @@
+{
+  "valid_cad": true,
+  "watertight": true,
+  "consistent_winding": true,
+  "components": 1,
+  "triangles": 6368,
+  "cad_volume_mm3": 5235.442934428683,
+  "mesh_volume_mm3": 5235.442711502842,
+  "dimensions_mm": [
+    57.21292233467102,
+    65.99862766265869,
+    15.0
+  ],
+  "section_minimum_widths_mm": {
+    "1": 2.997983318905118,
+    "6": 1.5989247139707519,
+    "14.999": 0.5999299280642221
+  },
+  "settings": {
+    "wall": 1.6,
+    "edge": 0.6,
+    "rim_height": 4,
+    "rim_outer_offset_from_opening": 3,
+    "height": 15,
+    "taper_height": 3,
+    "source_wall": 1.6
+  }
+}

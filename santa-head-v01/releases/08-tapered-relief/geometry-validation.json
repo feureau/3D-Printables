@@ -1,0 +1,39 @@
+{
+  "01_base_cutter": {
+    "valid_cad": true,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "triangles": 6040,
+    "cad_volume_mm3": 5083.561661987298,
+    "mesh_volume_mm3": 5083.561473083479,
+    "dimensions_mm": [
+      57.61286377906799,
+      66.3985390663147,
+      15.0
+    ]
+  },
+  "02_base_embosser": {
+    "valid_cad": true,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "triangles": 18614,
+    "cad_volume_mm3": 8875.032272017366,
+    "mesh_volume_mm3": 8875.032358365386,
+    "dimensions_mm": [
+      49.813192784786224,
+      58.59953153133392,
+      6.5
+    ]
+  },
+  "tip_taper_rise_mm": 0.35,
+  "tip_taper_run_mm": 0.45,
+  "rim_offset_mm": 3.2,
+  "wall_mm": 1.6,
+  "pocket_depth_mm": 1.5,
+  "insert_clearance_mm": [
+    0.1490711615912263,
+    0.14952067398504154
+  ]
+}

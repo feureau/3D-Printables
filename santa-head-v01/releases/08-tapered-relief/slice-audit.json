@@ -1,0 +1,28 @@
+{
+  "1": [
+    "02_base_embosser",
+    "01_base_cutter",
+    "03_base_handle"
+  ],
+  "tapered_wall_layer_z_mm": 5.94,
+  "tapered_wall_coverage": [
+    0.998985368311851,
+    0.9991384318561443,
+    0.9986969780278292,
+    0.9986846026828661,
+    0.9956985544480684,
+    0.9974488480098072
+  ],
+  "smooth_boss_coverage": [
+    0.9931761811213642,
+    0.9995141978317623
+  ],
+  "2": [
+    "04_red_cap_cutter",
+    "05_red_nose_cutter",
+    "06_cap_pusher"
+  ],
+  "3": [
+    "07_nose_pusher"
+  ]
+}
